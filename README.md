@@ -16,7 +16,7 @@ Die Website ist unter **http://localhost:3000** erreichbar. Für eine reproduzie
 ## Enthalten
 
 - Vollständig gestaltete Startseite mit Leistungen, Atelier, Ablauf, Journal und FAQ.
-- Eigener 22-sekündiger Full-HD-Hero-Film mit Wiedergabesteuerung, großem Film-Dialog und Rücksicht auf reduzierte Bewegung.
+- Eigener 22-sekündiger Full-HD-Hero-Film mit 60 fps und ruhiger, subpixelgenauer Kamerabewegung mit Wiedergabesteuerung, großem Film-Dialog und Rücksicht auf reduzierte Bewegung.
 - Fünf eigens generierte, lokal gespeicherte Interior-Visualisierungen im WebP-Format.
 - Filterbares Portfolio und drei ausgearbeitete Projektseiten.
 - Journalübersicht und drei vollständige Artikel.

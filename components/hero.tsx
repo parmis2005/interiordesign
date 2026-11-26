@@ -2,6 +2,8 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Pause, Play, Plus, X } from "lucide-react";
+const FILM_SOURCE = "/video/hero.mp4?v=steady-60fps";
+
 export function Hero() {
   const video = useRef<HTMLVideoElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -33,7 +35,7 @@ export function Hero() {
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
       >
-        <source src="/video/hero.mp4" type="video/mp4" />
+        <source src={FILM_SOURCE} type="video/mp4" />
       </video>
       <div className="hero-shade" />
       <div className="hero-content">
@@ -119,7 +121,7 @@ export function Hero() {
             loop
             preload="none"
             poster="/images/hero.webp"
-            src="/video/hero.mp4"
+            src={FILM_SOURCE}
           />
           <p>VÉRUNE · Ein Gefühl von Zuhause</p>
         </div>

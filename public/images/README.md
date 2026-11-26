@@ -11,3 +11,5 @@ Created for this fictional studio using the built-in OpenAI image generation too
 Art direction across all prompts: original photorealistic architectural editorial photography, warm natural materials, quiet European luxury, believable texture, no people, no logos or text. These images depict fictional concept interiors, not completed client projects.
 
 `../video/hero.mp4` is a silent film made from these generated stills using smooth digital camera motion and dissolves. It is not live-action footage or generative video. Recreate it with `python3 scripts/render-film.py` from the repository root (FFmpeg required).
+
+The film is rendered at 60 fps with a restrained 2% zoom, cosine easing and cubic subpixel sampling in 4:4:4 color. This avoids integer crop stepping and chroma jitter; browser-compatible 4:2:0 conversion happens after compositing. The opening and closing shot share the same framing and come to rest at the loop boundary.

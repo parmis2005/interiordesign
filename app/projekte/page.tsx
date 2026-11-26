@@ -1,0 +1,28 @@
+import type { Metadata } from "next";
+import { ProjectGrid } from "@/components/project-grid";
+import { ContactBand } from "@/components/chrome";
+export const metadata: Metadata = { title: "Unsere Wohnwelten" };
+export default function Projects() {
+  return (
+    <main id="main">
+      <div id="top" />
+      <section className="section page-intro">
+        <span className="eyebrow">Das Portfolio · Fiktive Wohnkonzepte</span>
+        <h1>
+          Räume mit Charakter.
+          <br />
+          <em>Und einem Gefühl von dir.</em>
+        </h1>
+        <p>
+          Jedes Zuhause erzählt eine andere Geschichte. Entdecke drei
+          Wohnwelten, die unsere Haltung zu Form, Material und Atmosphäre
+          zeigen.
+        </p>
+      </section>
+      <section className="section portfolio-list">
+        <ProjectGrid filterable />
+      </section>
+      <ContactBand />
+    </main>
+  );
+}

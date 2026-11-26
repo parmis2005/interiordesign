@@ -1,0 +1,124 @@
+export const projects = [
+  {
+    slug: "casa-lume",
+    title: "Casa Lume",
+    category: "Wohnen",
+    subtitle: "Licht. Leichtigkeit. Ein neues Lebensgefühl.",
+    image: "hero.webp",
+    location: "Lichtenau am See",
+    area: "128 m²",
+    year: "2026",
+    materials: "Travertin · Eiche · Leinen",
+    description:
+      "Ein offener Wohnraum, der den Tag mit dem Licht verändert. Sanfte Rundungen treffen auf ehrliche Materialien. Statt vieler Einzelstücke entsteht ein ruhiges Ganzes – mit Platz für das Leben dazwischen.",
+    challenge:
+      "Der Wunsch: ein großzügiger Wohnbereich, der trotz seiner Offenheit Geborgenheit vermittelt. Wohnen, Lesen und Zusammensein sollten selbstverständlich ineinander übergehen.",
+    solution:
+      "Ein tiefes, skulpturales Sofa bildet den Mittelpunkt. Helle Natursteine und geölte Eiche nehmen das Tageslicht auf. Bodentiefe Vorhänge filtern die Sonne und geben dem Raum seine weiche Kontur.",
+  },
+  {
+    slug: "the-slow-suite",
+    title: "The Slow Suite",
+    category: "Schlafen",
+    subtitle: "Ein Rückzugsort. Ganz ohne Eile.",
+    image: "bedroom.webp",
+    location: "Falkenried",
+    area: "42 m²",
+    year: "2026",
+    materials: "Walnuss · Kalkputz · Bouclé",
+    description:
+      "Ein Schlafzimmer wie ein tiefer Atemzug. Gedämpfte Naturfarben, taktile Oberflächen und bewusst gesetztes Licht schaffen einen Ort, an dem der Alltag leiser wird.",
+    challenge:
+      "Aus einem unruhigen Raum sollte ein klarer, warmer Rückzugsort werden. Stauraum durfte großzügig sein, aber optisch in den Hintergrund treten.",
+    solution:
+      "Durchgehende Holzflächen verbergen den Stauraum. Ein gepolstertes Bett, weiche Textilien und warmes indirektes Licht sorgen für ein wohltuendes Gleichgewicht.",
+  },
+  {
+    slug: "maison-olive",
+    title: "Maison Olive",
+    category: "Essen",
+    subtitle: "Für die Momente, die länger bleiben.",
+    image: "dining.webp",
+    location: "Rosental",
+    area: "76 m²",
+    year: "2025",
+    materials: "Eiche · Keramik · Naturstein",
+    description:
+      "Ein Ort für lange Abende, gute Gespräche und die kleinen Rituale des Alltags. Maison Olive verbindet eine klare Formensprache mit der Wärme natürlicher Materialien.",
+    challenge:
+      "Küche und Essbereich sollten eine gemeinsame Sprache sprechen. Gefragt war ein offener Mittelpunkt, der sich für den ersten Kaffee ebenso richtig anfühlt wie für ein Abendessen mit Freunden.",
+    solution:
+      "Ein großzügiger Holztisch, skulpturale Leuchten und eine warme, mineralische Farbwelt geben dem Raum Struktur. Handgefertigte Keramik setzt leise, persönliche Akzente.",
+  },
+];
+export const articles = [
+  {
+    slug: "die-kunst-der-ruhe",
+    title: "Die Kunst, Ruhe zu gestalten.",
+    category: "Wohngefühl",
+    image: "bedroom.webp",
+    time: "4 Min. Lesezeit",
+    intro:
+      "Warum Räume nicht mehr brauchen, sondern das Richtige. Und wie aus bewussten Entscheidungen ein Zuhause zum Durchatmen entsteht.",
+    sections: [
+      {
+        title: "Freiraum ist auch Gestaltung.",
+        text: "Nicht jede Wand braucht ein Bild. Nicht jede Ecke ein Möbelstück. Freie Flächen lassen den Blick wandern und geben besonderen Dingen Raum. Beginne mit der Frage, was du in einem Zimmer wirklich tun möchtest. Alles, was dieses Gefühl unterstützt, darf bleiben.",
+      },
+      {
+        title: "Materialien, die man spüren möchte.",
+        text: "Leinen, offenporiges Holz und weicher Wollstoff bringen eine natürliche Tiefe in den Raum. Ihre kleinen Unregelmäßigkeiten machen sie lebendig. Kombiniere wenige Materialien und wiederhole sie bewusst, damit sich ein roter Faden durch dein Zuhause zieht.",
+      },
+      {
+        title: "Licht verändert alles.",
+        text: "Eine einzige Deckenleuchte kann einen Raum ausleuchten, aber selten Atmosphäre schaffen. Plane mehrere Lichtinseln: eine Leuchte zum Lesen, indirektes Licht am Regal und ein sanftes Leuchten in der Tiefe. So entsteht ein Raum, der auch am Abend Geborgenheit ausstrahlt.",
+      },
+    ],
+  },
+  {
+    slug: "materialien-mit-charakter",
+    title: "Ehrliche Materialien. Echte Wärme.",
+    category: "Materialkunde",
+    image: "materials.webp",
+    time: "5 Min. Lesezeit",
+    intro:
+      "Von porösem Travertin bis zu weichem Leinen: Materialien erzählen ihre eigene Geschichte. Wir geben ihnen Raum.",
+    sections: [
+      {
+        title: "Naturstein als ruhiger Gegenpol.",
+        text: "Travertin bringt mit seinen offenen Poren und sanften Farbübergängen eine besondere Ruhe in den Raum. Als Tischplatte, kleine Ablage oder einzelnes Objekt entfaltet er bereits viel Wirkung. Seine Oberfläche verändert sich mit der Nutzung – Patina gehört zu seinem Charakter.",
+      },
+      {
+        title: "Holz verbindet.",
+        text: "Eiche wirkt leicht und natürlich, Walnuss warm und tief. Eine dominante Holzart sorgt für Zusammenhang. Weitere Hölzer lassen sich über einen ähnlichen Unterton integrieren. Entscheidend ist nicht, dass alles gleich aussieht, sondern dass die Materialien miteinander sprechen.",
+      },
+      {
+        title: "Textilien machen den Unterschied.",
+        text: "Ein schwerer Leinenvorhang, ein strukturierter Teppich und ein weiches Kissen verändern die Akustik und das Gefühl eines Raumes. Wähle Texturen, die sich ergänzen, und bleibe bei der Farbwahl innerhalb einer ruhigen Familie.",
+      },
+    ],
+  },
+  {
+    slug: "ein-tisch-viele-momente",
+    title: "Ein Tisch. So viele Möglichkeiten.",
+    category: "Inspiration",
+    image: "dining.webp",
+    time: "3 Min. Lesezeit",
+    intro:
+      "Der Essbereich ist mehr als ein Platz zum Essen. Er ist der Mittelpunkt für Begegnungen, Ideen und gemeinsame Zeit.",
+    sections: [
+      {
+        title: "Der Alltag gibt die Form vor.",
+        text: "Ein runder Tisch fördert das Gespräch, eine lange Tafel bietet Raum für große Runden. Denke bei der Auswahl nicht nur an besondere Anlässe, sondern auch an deinen ganz normalen Dienstag. Ein gutes Möbel passt zu beiden.",
+      },
+      {
+        title: "Die Leuchte als Mittelpunkt.",
+        text: "Eine Pendelleuchte verbindet Tisch und Raum. Ihr Licht sollte die Oberfläche weich erfassen, ohne zu blenden. Dimmbarkeit gibt dir die Freiheit, vom konzentrierten Arbeiten zum entspannten Abend überzugehen.",
+      },
+      {
+        title: "Wenige Dinge, bewusst gewählt.",
+        text: "Eine Schale aus Keramik, frische Zweige und gutes Leinen brauchen keine große Inszenierung. Lass dem Tisch genug freie Fläche. Die schönste Dekoration sind ohnehin die Menschen, die sich um ihn versammeln.",
+      },
+    ],
+  },
+];

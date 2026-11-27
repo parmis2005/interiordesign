@@ -43,7 +43,7 @@ export function ProjectGrid({
         {visible.map((p, index) => (
           <Link
             className="project-card"
-            href={`/projekte/${p.slug}`}
+            href={`/kontakt?projekt=${encodeURIComponent(p.title)}`}
             key={`${p.slug}-${index}`}
           >
             <div className="project-image">

@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 const nav = [
-  ["Projekte", "/kontakt"],
+  ["Projekte", "/projekte"],
   ["Leistungen", "/#leistungen"],
   ["Das Atelier", "/#atelier"],
   ["Journal", "/journal"],

@@ -56,7 +56,7 @@ export default function Home() {
             Alle Projekte ansehen <PlusMark />
           </Link>
         </div>
-        <ProjectGrid />
+        <ProjectGrid featured />
         <p className="section-footnote">
           Erfundene Wohnwelten. Eigens für VÉRUNE visualisiert.
         </p>

@@ -3,12 +3,23 @@ import Link from "next/link";
 import { useState } from "react";
 import { Plus } from "lucide-react";
 import { galleryItems } from "@/lib/content";
-export function ProjectGrid({ filterable = false }: { filterable?: boolean }) {
+export function ProjectGrid({
+  filterable = false,
+  featured = false,
+}: {
+  filterable?: boolean;
+  featured?: boolean;
+}) {
   const [filter, setFilter] = useState("Alle Räume");
-  const visible =
+  const allVisible =
     filter === "Alle Räume"
       ? galleryItems
       : galleryItems.filter((p) => p.category === filter);
+  const visible = featured
+    ? ["Wohnen", "Schlafen", "Essen", "Bad"].map((category) =>
+        galleryItems.find((p) => p.category === category),
+    ).filter((item): item is (typeof galleryItems)[number] => Boolean(item))
+    : allVisible;
   return (
     <>
       {filterable && (

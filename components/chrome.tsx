@@ -51,7 +51,7 @@ export function Header() {
     };
   }, [open]);
   return (
-    <header className="site-header">
+    <header className={`site-header ${pathname === "/" ? "hero-header" : ""}`}>
       <Link href="/" className="wordmark" aria-label="Vérune Startseite">
         VÉRUNE<span>INTERIOR ATELIER</span>
       </Link>

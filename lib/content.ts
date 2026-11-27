@@ -21,7 +21,7 @@ export const projects = [
     title: "The Slow Suite",
     category: "Schlafen",
     subtitle: "Ein Rückzugsort. Ganz ohne Eile.",
-    image: "bedroom.webp",
+    image: "generated/bedroom-quiet.png",
     location: "Falkenried",
     area: "42 m²",
     year: "2026",
@@ -176,7 +176,7 @@ export const articles = [
     slug: "materialien-mit-charakter",
     title: "Ehrliche Materialien. Echte Wärme.",
     category: "Materialkunde",
-    image: "materials.webp",
+    image: "generated/living-room.png",
     time: "5 Min. Lesezeit",
     intro:
       "Von porösem Travertin bis zu weichem Leinen: Materialien erzählen ihre eigene Geschichte. Wir geben ihnen Raum.",
@@ -199,7 +199,7 @@ export const articles = [
     slug: "ein-tisch-viele-momente",
     title: "Ein Tisch. So viele Möglichkeiten.",
     category: "Inspiration",
-    image: "dining.webp",
+    image: "generated/dining-warm.png",
     time: "3 Min. Lesezeit",
     intro:
       "Der Essbereich ist mehr als ein Platz zum Essen. Er ist der Mittelpunkt für Begegnungen, Ideen und gemeinsame Zeit.",
@@ -215,6 +215,75 @@ export const articles = [
       {
         title: "Wenige Dinge, bewusst gewählt.",
         text: "Eine Schale aus Keramik, frische Zweige und gutes Leinen brauchen keine große Inszenierung. Lass dem Tisch genug freie Fläche. Die schönste Dekoration sind ohnehin die Menschen, die sich um ihn versammeln.",
+      },
+    ],
+  },
+  {
+    slug: "licht-im-bad",
+    title: "Licht, das den Morgen verändert.",
+    category: "Raumgefühl",
+    image: "generated/bath-full-01.png",
+    time: "4 Min. Lesezeit",
+    intro:
+      "Ein Badezimmer wird mit dem richtigen Licht vom funktionalen Raum zu einem ruhigen Anfang und Abschluss des Tages.",
+    sections: [
+      {
+        title: "Mehr als eine Lichtquelle.",
+        text: "Kombiniere weiches Grundlicht mit einer klaren Beleuchtung am Spiegel und einem warmen Akzent in der Tiefe. So bleibt das Bad praktisch, ohne seine Atmosphäre zu verlieren.",
+      },
+      {
+        title: "Oberflächen, die Licht aufnehmen.",
+        text: "Matte Fliesen, Naturstein und gebürstetes Metall verteilen Licht ruhiger als glänzende Flächen. Kleine Unterschiede in der Textur geben dem Raum Tiefe.",
+      },
+      {
+        title: "Ein Moment für dich.",
+        text: "Eine freie Ablage, ein gutes Handtuch und eine ruhige Farbpalette machen aus täglichen Routinen kleine Rituale.",
+      },
+    ],
+  },
+  {
+    slug: "arbeiten-mit-ruhe",
+    title: "Ein Arbeitsplatz, der mitdenkt.",
+    category: "Arbeitswelten",
+    image: "generated/work-full-01.png",
+    time: "5 Min. Lesezeit",
+    intro:
+      "Ein gutes Homeoffice muss nicht nach Büro aussehen. Es braucht Klarheit, Licht und genug Persönlichkeit für deinen Alltag.",
+    sections: [
+      {
+        title: "Die richtige Position.",
+        text: "Tageslicht von der Seite reduziert Spiegelungen und lässt den Blick zwischendurch nach draußen wandern. Der Schreibtisch darf Teil des Raumes sein, ohne ihn zu dominieren.",
+      },
+      {
+        title: "Ordnung mit Spielraum.",
+        text: "Geschlossene Fronten beruhigen die Fläche, offene Fächer geben wichtigen Dingen einen Platz. Plane beides ein, damit Funktion und Wohnlichkeit zusammenfinden.",
+      },
+      {
+        title: "Material statt Konferenzraum.",
+        text: "Holz, Leinen und eine gute Leuchte bringen Wärme in konzentrierte Stunden. Ein persönliches Objekt erinnert daran, dass auch Arbeit Teil des Lebens ist.",
+      },
+    ],
+  },
+  {
+    slug: "draussen-ankommen",
+    title: "Draußen beginnt ein anderes Zuhause.",
+    category: "Außenraum",
+    image: "generated/outdoor-full-01.png",
+    time: "4 Min. Lesezeit",
+    intro:
+      "Terrasse und Garten werden zu echten Wohnräumen, wenn Wege, Licht und Sitzplätze aufeinander abgestimmt sind.",
+    sections: [
+      {
+        title: "Räume ohne Wände.",
+        text: "Eine Pergola, eine niedrige Einfassung oder ein Wechsel im Bodenbelag schaffen Zonen, ohne den Garten zu teilen. So entsteht ein natürlicher Übergang zwischen innen und außen.",
+      },
+      {
+        title: "Licht für den Abend.",
+        text: "Indirekte Beleuchtung an Wegen und Pflanzen gibt Orientierung und lässt den Außenraum weiter wirken. Wenige warme Lichtpunkte sind oft stärker als eine gleichmäßige Ausleuchtung.",
+      },
+      {
+        title: "Leben, nicht dekorieren.",
+        text: "Bequeme Sitzplätze, Schatten und eine Ablage für Gläser machen den Garten alltagstauglich. Schönheit entsteht dort, wo man gerne bleibt.",
       },
     ],
   },

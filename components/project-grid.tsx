@@ -24,7 +24,7 @@ export function ProjectGrid({
     <>
       {filterable && (
         <div className="filter-bar" aria-label="Projekte filtern">
-          {["Alle Räume", "Wohnen", "Schlafen", "Essen", "Bad", "Arbeiten", "Außenbereich"].map((f) => (
+          {["Wohnen", "Schlafen", "Essen", "Bad", "Arbeiten", "Außenbereich"].map((f) => (
             <button
               key={f}
               aria-pressed={f === filter}

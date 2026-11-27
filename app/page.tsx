@@ -12,13 +12,13 @@ export default function Home() {
       <Hero />
       <div className="values-strip">
         <span>
-          <Shapes /> Individuell statt austauschbar
+          <Shapes /> Mit Gefühl gestaltet
         </span>
         <span>
-          <Leaf /> Natürliche Materialien
+          <Leaf /> Materialien mit Seele
         </span>
         <span>
-          <Sun /> Räume zum Ankommen
+          <Sun /> Räume für dein Leben
         </span>
       </div>
       <section id="philosophie" className="section intro">

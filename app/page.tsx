@@ -86,7 +86,7 @@ export default function Home() {
             {
               title: "Der erste Impuls",
               name: "Interior Beratung",
-              price: "190",
+              price: "290",
               suffix: " / Beratung",
               text: "Neue Perspektiven für dein Zuhause. Gemeinsam finden wir heraus, was dein Raum braucht.",
               features: [
@@ -99,7 +99,7 @@ export default function Home() {
             {
               title: "Ein Raum, ein Gefühl",
               name: "Raumkonzept",
-              price: "890",
+              price: "990",
               suffix: " / Raum",
               text: "Aus deinen Wünschen wird ein stimmiges Ganzes. Individuell geplant, bis ins Detail.",
               features: [

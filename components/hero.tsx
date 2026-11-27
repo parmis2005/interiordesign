@@ -3,11 +3,19 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { Pause, Play, Plus, X } from "lucide-react";
 const FILM_SOURCE = "/video/hero.mp4?v=steady-60fps";
+const HERO_SOURCES = [
+  "/video/hero.mp4?v=hero-01",
+  "/video/outdoor-garden.mp4",
+  "/video/outdoor-pool.mp4",
+  "/video/bathroom-light.mp4",
+  "/video/dining-light.mp4",
+];
 
 export function Hero() {
   const video = useRef<HTMLVideoElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const [playing, setPlaying] = useState(false);
+  const [heroVideo, setHeroVideo] = useState(0);
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
     const apply = () => {
@@ -24,18 +32,19 @@ export function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title">
       <video
+        key={HERO_SOURCES[heroVideo]}
         ref={video}
         className="hero-video"
         aria-label="Wohnwelten von VÉRUNE"
         poster="/images/hero.webp"
         muted
-        loop
         playsInline
         preload="metadata"
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
+        onEnded={() => setHeroVideo((current) => (current + 1) % HERO_SOURCES.length)}
       >
-        <source src={FILM_SOURCE} type="video/mp4" />
+        <source src={HERO_SOURCES[heroVideo]} type="video/mp4" />
       </video>
       <div className="hero-shade" />
       <div className="hero-content">

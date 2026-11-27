@@ -51,6 +51,23 @@ export const projects = [
       "Ein großzügiger Holztisch, skulpturale Leuchten und eine warme, mineralische Farbwelt geben dem Raum Struktur. Handgefertigte Keramik setzt leise, persönliche Akzente.",
   },
 ];
+export const galleryItems = [
+  ...projects,
+  { slug: "lume-living-detail", title: "Licht über dem Wohnraum", category: "Wohnen", subtitle: "Indirektes Licht, weiche Formen und ruhige Kontraste.", image: "generated/living-fireplace.png", area: "Wohnbereich" },
+  { slug: "lume-reading-detail", title: "Leseecke in Oliv", category: "Wohnen", subtitle: "Ein stiller Lieblingsplatz mit Charakter.", image: "generated/living-reading.png", area: "Wohnbereich" },
+  { slug: "lume-curved-sofa", title: "Runde Formen", category: "Wohnen", subtitle: "Weiche Konturen für entspannte Abende.", image: "generated/living-curved.png", area: "Wohnbereich" },
+  { slug: "slow-bedroom-detail", title: "Die stille Suite", category: "Schlafen", subtitle: "Texturen, die den Alltag leiser machen.", image: "generated/bedroom-linen.png", area: "Schlafzimmer" },
+  { slug: "bedroom-corner-detail", title: "Morgenlicht", category: "Schlafen", subtitle: "Ein Raum für den ersten Atemzug.", image: "generated/bedroom-corner.png", area: "Schlafzimmer" },
+  { slug: "bedroom-morning-detail", title: "Leinen und Licht", category: "Schlafen", subtitle: "Natürlich ruhig, vom ersten bis zum letzten Licht.", image: "generated/bedroom-morning.png", area: "Schlafzimmer" },
+  { slug: "olive-dining-detail", title: "Abendessen bei Olive", category: "Essen", subtitle: "Ein Tisch für lange Gespräche.", image: "generated/dining-table.png", area: "Essbereich" },
+  { slug: "table-ritual", title: "Das Tischritual", category: "Essen", subtitle: "Keramik, Holz und Zeit.", image: "generated/dining-detail.png", area: "Essbereich" },
+  { slug: "dining-oak-detail", title: "Die lange Tafel", category: "Essen", subtitle: "Platz für Alltag und besondere Abende.", image: "generated/dining-oak.png", area: "Essbereich" },
+  { slug: "stone-bath-detail", title: "Bad mit Spa-Gefühl", category: "Bad", subtitle: "Mineralische Oberflächen und warmes Licht.", image: "generated/bathroom-bathtub.png", area: "Bad" },
+  { slug: "bathroom-vanity-detail", title: "Stein, Wasser, Ruhe", category: "Bad", subtitle: "Ein Bad als täglicher Rückzugsort.", image: "generated/bathroom-vanity.png", area: "Bad" },
+  { slug: "bathroom-shower-detail", title: "Dusche im Abendlicht", category: "Bad", subtitle: "Dunkler Stein und warmes Wassergefühl.", image: "generated/bathroom-shower.png", area: "Bad" },
+  { slug: "bathroom-spa-detail", title: "Private Spa", category: "Bad", subtitle: "Ein tägliches Ritual mit Ruhe und Tiefe.", image: "generated/bathroom-spa.png", area: "Bad" },
+];
+
 export const articles = [
   {
     slug: "die-kunst-der-ruhe",

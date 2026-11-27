@@ -14,9 +14,9 @@ export default function Projects() {
           <em>Und einem Gefühl von dir.</em>
         </h1>
         <p>
-          Jedes Zuhause erzählt eine andere Geschichte. Entdecke drei
-          Wohnwelten, die unsere Haltung zu Form, Material und Atmosphäre
-          zeigen.
+          Jedes Zuhause erzählt eine andere Geschichte. Entdecke unsere
+          Wohnwelten, Materialstudien und filmischen Einblicke – von Wohnen
+          bis Bad.
         </p>
       </section>
       <section className="section portfolio-list">

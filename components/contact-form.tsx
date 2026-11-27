@@ -144,7 +144,9 @@ export function ContactForm() {
                   "Wohnzimmer",
                   "Schlafzimmer",
                   "Esszimmer & Küche",
+                  "Badezimmer",
                   "Homeoffice",
+                  "Außenbereich",
                   "Ganzes Zuhause",
                   "Ein anderer Raum",
                 ].map((v) => (

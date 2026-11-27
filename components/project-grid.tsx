@@ -67,10 +67,8 @@ export function ProjectGrid({
             <p>{p.subtitle}</p>
           </Link>
         ))}
-        {filterable && (filter === "Arbeiten" || filter === "Außenbereich") && (
-          <p className="gallery-empty">
-            {filter === "Arbeiten" ? "Arbeitswelten folgen bald." : "Außenbereiche folgen bald."}
-          </p>
+        {filterable && filter === "Arbeiten" && (
+          <p className="gallery-empty">Arbeitswelten folgen bald.</p>
         )}
       </div>
     </>

@@ -110,6 +110,18 @@ export const galleryItems = [
   { slug: "work-neutral-floating", title: "Floating Desk", category: "Arbeiten", subtitle: "Reduzierte Formen und viel Licht.", image: "generated/work-neutral-floating.png", area: "Arbeitsplatz" },
   { slug: "work-neutral-nook", title: "Quiet Nook", category: "Arbeiten", subtitle: "Ein stiller Platz im offenen Raum.", image: "generated/work-neutral-nook.png", area: "Arbeitsplatz" },
   { slug: "work-neutral-studio", title: "Light Studio", category: "Arbeiten", subtitle: "Klarheit als kreativer Ausgangspunkt.", image: "generated/work-neutral-studio.png", area: "Studio" },
+  { slug: "outdoor-garden-villa", title: "Garden Villa", category: "Außenbereich", subtitle: "Architektur, Grün und Abendlicht.", image: "generated/outdoor-garden-villa.png", area: "Garten" },
+  { slug: "outdoor-path", title: "Garden Path", category: "Außenbereich", subtitle: "Ein Weg durch strukturierte Bepflanzung.", image: "generated/outdoor-path.png", area: "Garten" },
+  { slug: "outdoor-courtyard", title: "Quiet Courtyard", category: "Außenbereich", subtitle: "Ein geschützter Außenraum mit klarer Form.", image: "generated/outdoor-courtyard.png", area: "Innenhof" },
+  { slug: "outdoor-mediterranean", title: "Mediterranean Garden", category: "Außenbereich", subtitle: "Oliven, Lavendel und heller Naturstein.", image: "generated/outdoor-mediterranean.png", area: "Garten" },
+  { slug: "outdoor-pergola", title: "Pergola Evenings", category: "Außenbereich", subtitle: "Draußen wohnen unter blühenden Ranken.", image: "generated/outdoor-pergola.png", area: "Terrasse" },
+  { slug: "outdoor-dining", title: "Outdoor Dining", category: "Außenbereich", subtitle: "Eine Tafel für lange Sommerabende.", image: "generated/outdoor-dining.png", area: "Terrasse" },
+  { slug: "outdoor-firepit", title: "Firepit Lounge", category: "Außenbereich", subtitle: "Wärme und Ruhe unter freiem Himmel.", image: "generated/outdoor-firepit.png", area: "Lounge" },
+  { slug: "outdoor-covered-lounge", title: "Covered Lounge", category: "Außenbereich", subtitle: "Ein zweites Wohnzimmer im Garten.", image: "generated/outdoor-covered-lounge.png", area: "Terrasse" },
+  { slug: "outdoor-pool-courtyard", title: "Pool Courtyard", category: "Außenbereich", subtitle: "Wasser als ruhiger Mittelpunkt.", image: "generated/outdoor-pool-courtyard.png", area: "Pool" },
+  { slug: "outdoor-pool-villa", title: "Villa Pool", category: "Außenbereich", subtitle: "Klare Linien und tiefe Blautöne.", image: "generated/outdoor-pool-villa.png", area: "Pool" },
+  { slug: "outdoor-plunge-pool", title: "Plunge Pool", category: "Außenbereich", subtitle: "Kompakt, grün und ganz privat.", image: "generated/outdoor-plunge-pool.png", area: "Pool" },
+  { slug: "outdoor-infinity-pool", title: "Infinity Horizon", category: "Außenbereich", subtitle: "Ein weiter Blick über Wasser und Landschaft.", image: "generated/outdoor-infinity-pool.png", area: "Pool" },
 ];
 
 export const articles = [

@@ -1033,6 +1033,12 @@ svg {
 .project-grid-full .project-card {
   padding-top: 0;
 }
+.gallery-empty {
+  grid-column: 1 / -1;
+  padding: 48px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
 .project-grid-full .project-image {
   height: 390px;
 }

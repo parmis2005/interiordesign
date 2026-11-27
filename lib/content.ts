@@ -98,6 +98,18 @@ export const galleryItems = [
   { slug: "bathroom-marble-lines", title: "Marble Lines", category: "Bad", subtitle: "Ein heller Rückzugsort mit klarer Geometrie.", image: "generated/bath-marble.png", area: "Bad" },
   { slug: "bathroom-shower-light", title: "Shower Light", category: "Bad", subtitle: "Glas, Stein und ein ruhiger Morgen.", image: "generated/bath-shower.png", area: "Bad" },
   { slug: "bathroom-vanity-light", title: "Vanity Light", category: "Bad", subtitle: "Helle Details für das tägliche Ritual.", image: "generated/bath-vanity.png", area: "Bad" },
+  { slug: "work-walnut", title: "Walnut Office", category: "Arbeiten", subtitle: "Ein warmer Arbeitsplatz mit Tiefe.", image: "generated/work-walnut.png", area: "Arbeitszimmer" },
+  { slug: "work-library", title: "Library Study", category: "Arbeiten", subtitle: "Fokus zwischen Büchern und Holz.", image: "generated/work-library.png", area: "Arbeitszimmer" },
+  { slug: "work-nook", title: "Writing Nook", category: "Arbeiten", subtitle: "Ein kleiner Ort für große Gedanken.", image: "generated/work-nook.png", area: "Arbeitsplatz" },
+  { slug: "work-study", title: "The Study", category: "Arbeiten", subtitle: "Klar, ruhig und ganz bei der Sache.", image: "generated/work-study.png", area: "Arbeitszimmer" },
+  { slug: "work-color-blue", title: "Cobalt Studio", category: "Arbeiten", subtitle: "Ein kreativer Arbeitsplatz mit Energie.", image: "generated/work-color-blue.png", area: "Studio" },
+  { slug: "work-color-mustard", title: "Mustard Desk", category: "Arbeiten", subtitle: "Farbe für neue Ideen.", image: "generated/work-color-mustard.png", area: "Studio" },
+  { slug: "work-color-graphic", title: "Graphic Office", category: "Arbeiten", subtitle: "Kontraste, Struktur und Fokus.", image: "generated/work-color-graphic.png", area: "Arbeitsplatz" },
+  { slug: "work-color-lilac", title: "Lilac Atelier", category: "Arbeiten", subtitle: "Ein Arbeitsraum mit eigener Handschrift.", image: "generated/work-color-lilac.png", area: "Studio" },
+  { slug: "work-neutral-oak", title: "Oak Workspace", category: "Arbeiten", subtitle: "Helle Ruhe für konzentriertes Arbeiten.", image: "generated/work-neutral-oak.png", area: "Arbeitszimmer" },
+  { slug: "work-neutral-floating", title: "Floating Desk", category: "Arbeiten", subtitle: "Reduzierte Formen und viel Licht.", image: "generated/work-neutral-floating.png", area: "Arbeitsplatz" },
+  { slug: "work-neutral-nook", title: "Quiet Nook", category: "Arbeiten", subtitle: "Ein stiller Platz im offenen Raum.", image: "generated/work-neutral-nook.png", area: "Arbeitsplatz" },
+  { slug: "work-neutral-studio", title: "Light Studio", category: "Arbeiten", subtitle: "Klarheit als kreativer Ausgangspunkt.", image: "generated/work-neutral-studio.png", area: "Studio" },
 ];
 
 export const articles = [

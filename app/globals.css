@@ -295,7 +295,7 @@ svg {
   display: flex;
   gap: 35px;
   padding-left: 20px;
-  transform: translateX(-55px);
+  transform: translate(-55px, 14px);
 }
 .desktop-nav a {
   font-size: 12px;
@@ -2660,11 +2660,54 @@ body {
 }
 
 .project-category {
-  background: var(--bordeaux);
+  background: rgba(239, 225, 202, 0.94);
+  color: var(--ink);
+  border-left: 0;
 }
 
 .text-link:hover {
   color: var(--bordeaux);
+}
+
+.faq-section {
+  grid-template-columns: minmax(360px, 0.9fr) 1.5fr;
+  gap: 9%;
+  padding-top: 125px;
+  padding-bottom: 135px;
+}
+
+.faq-section h2 {
+  font-size: clamp(48px, 5.5vw, 86px);
+  line-height: 1.04;
+  margin: 26px 0 60px;
+}
+
+.faq-section h2 em {
+  color: var(--bordeaux);
+}
+
+.faq-section > div > p {
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+.faq-section .text-link {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--olive);
+  font-size: 16px;
+}
+
+.faq-item h3 {
+  font-size: 18px;
+}
+
+.faq-item button {
+  padding: 27px 0;
+}
+
+.faq-item button .plus-mark {
+  font-size: 28px;
+  font-weight: 300;
 }
 
 .wordmark {

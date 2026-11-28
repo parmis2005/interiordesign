@@ -138,7 +138,7 @@ export function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© 2026 Persian Essence · Fiktiver Designentwurf</span>
+        <span>© 2026 Persian Essence</span>
         <div>
           <Link href="/impressum">Impressum</Link>
           <Link href="/datenschutz">Datenschutz</Link>

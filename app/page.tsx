@@ -57,9 +57,6 @@ export default function Home() {
           </Link>
         </div>
         <ProjectGrid featured />
-        <p className="section-footnote">
-          Erfundene Wohnwelten. Eigens für Persian Essence visualisiert.
-        </p>
       </section>
       <section id="leistungen" className="services-section section">
         <div className="section-heading">
@@ -157,9 +154,6 @@ export default function Home() {
             width="1200"
             height="1400"
           />
-          <span className="image-note">
-            Wo aus einem Gefühl ein Konzept wird.
-          </span>
         </div>
         <div className="atelier-copy">
           <span className="eyebrow">Das Atelier Persian Essence</span>
@@ -196,11 +190,6 @@ export default function Home() {
               <em>zu „Genau so.“</em>
             </h2>
           </div>
-          <p>
-            Ein klarer Weg. Ein offener Austausch.
-            <br />
-            Und Vorfreude mit jedem Schritt.
-          </p>
         </div>
         <div className="process-grid">
           {[

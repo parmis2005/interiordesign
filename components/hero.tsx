@@ -25,6 +25,13 @@ export function Hero() {
     media.addEventListener("change", apply);
     return () => media.removeEventListener("change", apply);
   }, []);
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timer = window.setTimeout(() => {
+      setHeroVideo((current) => (current + 1) % HERO_SOURCES.length);
+    }, 18000);
+    return () => window.clearTimeout(timer);
+  }, [heroVideo]);
   return (
     <section className="hero" aria-labelledby="hero-title">
       <video

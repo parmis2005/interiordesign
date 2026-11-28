@@ -346,6 +346,8 @@ svg {
 }
 .site-header:not(.hero-header) .header-cta {
   color: #000 !important;
+  background: transparent;
+  border-color: var(--bordeaux);
 }
 .site-header .header-cta:hover,
 .site-header.hero-header.is-scrolled .header-cta {

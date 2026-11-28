@@ -103,7 +103,7 @@ export default function Home() {
             {
               title: "Alles fügt sich zusammen",
               name: "Ganzheitliches Wohnen",
-              price: "2.900",
+              price: "3.900",
               suffix: " / Konzept",
               text: "Eine gemeinsame Handschrift für dein ganzes Zuhause. Vom ersten Gespräch bis zur letzten Textur.",
               features: [

@@ -1,14 +1,15 @@
 :root {
-  --paper: #f7f2e8;
-  --ink: #33271f;
-  --olive: #3e554b;
-  --sage: #ece4d5;
-  --line: #d9cdbd;
-  --muted: #74665a;
+  --paper: #f5f0e6;
+  --ink: #33251f;
+  --olive: #315b59;
+  --sage: #e8e1d6;
+  --line: #d5c9bb;
+  --muted: #74675e;
   --white: #fffefa;
   --saffron: #7b3038;
-  --clay: #a85f48;
+  --clay: #a65345;
   --bordeaux: #7b3038;
+  --persian-blue: #3e6274;
 }
 html {
   --font-serif: Georgia, "Times New Roman", serif !important;
@@ -67,7 +68,7 @@ a {
 }
 button:focus-visible,
 a:focus-visible {
-  outline: 2px solid #9b7d45;
+  outline: 2px solid var(--bordeaux);
   outline-offset: 6px;
 }
 input:focus-visible,
@@ -259,11 +260,11 @@ svg {
   font-size: 14px;
 }
 .hero-header .desktop-nav a:after {
-  background: #d2ad68;
+  background: var(--bordeaux);
 }
 .hero-header .header-cta {
   color: #f7f0e5;
-  border-color: #c6a05b;
+  border-color: var(--bordeaux);
   background: transparent;
   min-height: 44px;
   padding: 10px 24px;
@@ -271,9 +272,9 @@ svg {
   border-radius: 999px;
 }
 .hero-header .header-cta:hover {
-  color: var(--ink);
-  background: #d1ac65;
-  border-color: #d1ac65;
+  color: var(--white);
+  background: var(--bordeaux);
+  border-color: var(--bordeaux);
 }
 .wordmark {
   font-family: var(--font-serif), serif;
@@ -423,13 +424,13 @@ svg {
   border-radius: 999px;
   font-size: 14px;
   padding: 13px 32px;
-  background: #d1aa61;
-  color: var(--ink);
-  border-color: #d1aa61;
+  background: var(--bordeaux);
+  color: var(--white);
+  border-color: var(--bordeaux);
 }
 .hero-actions .button:hover {
-  background: #e0bd78;
-  border-color: #e0bd78;
+  background: #5f2530;
+  border-color: #5f2530;
 }
 .film-button {
   display: flex;
@@ -1000,7 +1001,7 @@ svg {
   padding: 56px 24px 48px;
 }
 .contact-band > .eyebrow {
-  color: #d2d6c4;
+  color: #dfd4c8;
   font-size: 12px;
 }
 .contact-band h2 {

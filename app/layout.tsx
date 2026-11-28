@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { Header, Footer } from "@/components/chrome";
+import { ScrollEffects } from "@/components/scroll-effects";
 import "./globals.css";
 const serif = localFont({
   src: [
@@ -66,6 +67,7 @@ export default function RootLayout({
           Zum Inhalt springen
         </a>
         <Header />
+        <ScrollEffects />
         {children}
         <Footer />
       </body>

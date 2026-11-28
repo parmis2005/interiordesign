@@ -4,6 +4,7 @@ import { Hero } from "@/components/hero";
 import { ProjectGrid } from "@/components/project-grid";
 import { FAQ } from "@/components/faq";
 import { ContactBand } from "@/components/chrome";
+import { ProcessTimeline } from "@/components/process-timeline";
 import { articles } from "@/lib/content";
 export default function Home() {
   return (
@@ -191,32 +192,7 @@ export default function Home() {
             </h2>
           </div>
         </div>
-        <div className="process-grid">
-          {[
-            [
-              "Kennenlernen",
-              "Wir hören zu. Deinen Wünschen, deinen Ideen und dem, was sich verändern darf.",
-            ],
-            [
-              "Gefühl entwickeln",
-              "Farben, Formen und Materialien finden zusammen. Dein persönliches Konzept wird sichtbar.",
-            ],
-            [
-              "Ins Detail gehen",
-              "Aus Ideen werden Pläne. Wir stimmen Möbel, Licht und Proportionen aufeinander ab.",
-            ],
-            [
-              "Zuhause ankommen",
-              "Alles findet seinen Platz. Und aus einem Raum wird dein ganz persönlicher Lieblingsort.",
-            ],
-          ].map(([title, text]) => (
-            <article key={title}>
-              <span className="process-dot" />
-              <h3>{title}</h3>
-              <p>{text}</p>
-            </article>
-          ))}
-        </div>
+        <ProcessTimeline />
       </section>
       <section className="quiet-quote">
         <img

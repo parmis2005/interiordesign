@@ -11,12 +11,19 @@ const nav = [
 ];
 export function Header() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
   const toggle = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLElement>(null);
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 32);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   useEffect(() => {
     if (!open) return;
     const old = document.body.style.overflow;
@@ -51,7 +58,7 @@ export function Header() {
     };
   }, [open]);
   return (
-    <header className={`site-header ${pathname === "/" ? "hero-header" : ""}`}>
+    <header className={`site-header ${pathname === "/" ? "hero-header" : ""} ${scrolled ? "is-scrolled" : ""}`}>
       <Link href="/" className="wordmark" aria-label="Vérune Startseite">
         Persian Essence<span>INTERIOR ATELIER</span>
       </Link>

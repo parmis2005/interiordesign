@@ -198,7 +198,7 @@ export const articles = [
   },
   {
     slug: "materialien-mit-charakter",
-    title: "Ehrliche Materialien. Echte Wärme.",
+    title: "Ehrliche Wärme. Ehrliche Materialien.",
     category: "Materialkunde",
     image: "generated/living-room.png",
     time: "5 Min. Lesezeit",

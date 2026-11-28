@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 const nav = [
-  ["Projekte", "/projekte"],
+  ["Projekte", "/projekte?filter=Wohnen"],
   ["Leistungen", "/#leistungen"],
   ["Das Atelier", "/#atelier"],
   ["Journal", "/journal"],
@@ -120,7 +120,7 @@ export function Footer() {
         </div>
         <div>
           <span className="eyebrow">Entdecken</span>
-          <Link href="/projekte">Unsere Projekte</Link>
+          <Link href="/projekte?filter=Wohnen">Unsere Projekte</Link>
           <Link href="/#leistungen">Unsere Leistungen</Link>
           <Link href="/#atelier">Das Atelier</Link>
           <Link href="/journal">Journal</Link>

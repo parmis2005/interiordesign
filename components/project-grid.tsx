@@ -6,11 +6,13 @@ import { galleryItems } from "@/lib/content";
 export function ProjectGrid({
   filterable = false,
   featured = false,
+  initialFilter = "Alle Räume",
 }: {
   filterable?: boolean;
   featured?: boolean;
+  initialFilter?: string;
 }) {
-  const [filter, setFilter] = useState("Alle Räume");
+  const [filter, setFilter] = useState(initialFilter);
   const allVisible =
     filter === "Alle Räume"
       ? galleryItems
@@ -60,9 +62,6 @@ export function ProjectGrid({
             </div>
             <div className="project-info">
               <h3>{p.title}</h3>
-              <span>
-                {p.category} · {p.area}
-              </span>
             </div>
             <p>{p.subtitle}</p>
           </Link>

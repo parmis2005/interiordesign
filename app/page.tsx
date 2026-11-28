@@ -52,7 +52,7 @@ export default function Home() {
               <em>So stimmig wie ein Zuhause.</em>
             </h2>
           </div>
-          <Link className="text-link" href="/projekte">
+          <Link className="text-link" href="/projekte?filter=Wohnen">
             Alle Projekte ansehen <PlusMark />
           </Link>
         </div>
@@ -73,13 +73,6 @@ export default function Home() {
               <em>Unsere Expertise.</em>
             </h2>
           </div>
-          <p>
-            Manchmal braucht es einen neuen Blick.
-            <br />
-            Manchmal einen ganz neuen Anfang.
-            <br />
-            Wir begleiten dich auf deinem Weg.
-          </p>
         </div>
         <div className="services-grid">
           {[

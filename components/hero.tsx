@@ -55,7 +55,7 @@ export function Hero() {
           <br className="desktop-break" /> Sondern sich nach dir anfühlen.
         </p>
         <div className="hero-actions">
-          <Link href="/projekte" className="button button-light">
+          <Link href="/projekte?filter=Wohnen" className="button button-light">
             Unsere Projekte entdecken
           </Link>
         </div>

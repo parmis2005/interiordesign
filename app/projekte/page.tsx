@@ -2,7 +2,13 @@ import type { Metadata } from "next";
 import { ProjectGrid } from "@/components/project-grid";
 import { ContactBand } from "@/components/chrome";
 export const metadata: Metadata = { title: "Unsere Wohnwelten" };
-export default function Projects() {
+export default async function Projects({
+  searchParams,
+}: {
+  searchParams: Promise<{ filter?: string }>;
+}) {
+  const params = await searchParams;
+  const initialFilter = params.filter === "Wohnen" ? "Wohnen" : "Alle Räume";
   return (
     <main id="main">
       <div id="top" />
@@ -20,7 +26,7 @@ export default function Projects() {
         </p>
       </section>
       <section className="section portfolio-list">
-        <ProjectGrid filterable />
+        <ProjectGrid filterable initialFilter={initialFilter} />
       </section>
       <ContactBand />
     </main>

@@ -344,6 +344,13 @@ svg {
   min-height: 43px;
   padding: 11px 20px;
 }
+.site-header:not(.hero-header) .header-cta {
+  color: #000 !important;
+}
+.site-header .header-cta:hover,
+.site-header.hero-header.is-scrolled .header-cta {
+  color: #000 !important;
+}
 .menu-toggle {
   display: none;
   border: 0;

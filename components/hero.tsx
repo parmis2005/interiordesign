@@ -31,7 +31,7 @@ export function Hero() {
       <div className="hero-shade" />
       <div className="hero-content">
         <div className="eyebrow hero-eyebrow">
-          <span /> Interior Design mit Persönlichkeit
+          <span /> Interior Design mit Persönlichkeit <span />
         </div>
         <h1 id="hero-title">
           Ein Zuhause.

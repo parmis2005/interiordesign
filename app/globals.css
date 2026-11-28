@@ -353,6 +353,14 @@ svg {
 .site-header.hero-header.is-scrolled .header-cta {
   color: #000 !important;
 }
+
+/* Editorial serif treatment for Journal article titles. */
+.journal-list .journal-card h2,
+.journal-section .journal-card h3 {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
 .menu-toggle {
   display: none;
   border: 0;
@@ -2967,4 +2975,23 @@ body {
   .contact-intro h1 {
     font-size: 36px;
   }
+}
+
+/* Final override: Journal article titles use the requested serif style. */
+.journal-list .journal-card h2,
+.journal-section .journal-card h3 {
+  font-family: var(--font-serif), Georgia, serif !important;
+  font-weight: 400 !important;
+  letter-spacing: -0.025em;
+}
+
+.journal-list .journal-card,
+.journal-section .journal-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.journal-list .journal-card .text-link,
+.journal-section .journal-card .text-link {
+  margin-top: auto;
 }

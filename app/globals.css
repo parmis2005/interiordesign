@@ -335,7 +335,7 @@ svg {
   background: #5a5949;
   color: var(--white);
 }
-.hero-video,
+.hero-image,
 .hero-shade {
   position: absolute;
   inset: 0;
@@ -343,29 +343,18 @@ svg {
   height: 100%;
   object-fit: cover;
 }
-.hero-video {
+.hero-image {
   object-position: center 58%;
-  animation: hero-scene 18s ease-out both;
-  transform-origin: center center;
+  opacity: 0;
+  transition: opacity 1.8s ease-in-out;
 }
-
-@keyframes hero-scene {
-  0% {
-    opacity: 0;
-    transform: scale(1.04);
-  }
-  12% {
-    opacity: 1;
-  }
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
+.hero-image.is-active {
+  opacity: 1;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-video {
-    animation: none;
+  .hero-image {
+    transition: none;
   }
 }
 .hero-shade {
@@ -1804,7 +1793,7 @@ svg {
       linear-gradient(90deg, #18211570, #1d261e0d),
       linear-gradient(0deg, #16201699, transparent 80%);
   }
-  .hero-video {
+  .hero-image {
     object-position: 57% center;
   }
   .hero-actions {
@@ -2434,7 +2423,7 @@ svg {
     animation: none !important;
     transition: none !important;
   }
-  .hero-video {
+  .hero-image {
     animation: none;
   }
 }

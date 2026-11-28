@@ -345,6 +345,28 @@ svg {
 }
 .hero-video {
   object-position: center 58%;
+  animation: hero-scene 18s ease-out both;
+  transform-origin: center center;
+}
+
+@keyframes hero-scene {
+  0% {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  12% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-video {
+    animation: none;
+  }
 }
 .hero-shade {
   background:
@@ -2708,6 +2730,59 @@ body {
 .faq-item button .plus-mark {
   font-size: 28px;
   font-weight: 300;
+}
+
+.faq-section h2 {
+  font-size: clamp(38px, 4.2vw, 64px);
+}
+
+@media (min-width: 761px) {
+  .faq-section {
+    grid-template-columns: minmax(430px, 0.92fr) 1.5fr;
+    gap: 8.5%;
+    padding-top: 95px;
+    padding-bottom: 105px;
+  }
+
+  .faq-section h2 {
+    font-size: clamp(50px, 4.2vw, 70px);
+    margin: 22px 0 42px;
+  }
+
+  .faq-section > div > p {
+    font-size: 19px;
+  }
+
+  .faq-item h3 {
+    font-size: 18px;
+  }
+
+  .faq-item button {
+    padding: 22px 0;
+  }
+}
+
+/* All expandable and directional links use the same compact Journal treatment. */
+.section-heading > .text-link,
+.intro-bottom .text-link,
+.atelier-copy .text-link,
+.faq-section .text-link,
+.journal-card .text-link {
+  width: 228px;
+  gap: 28px;
+  font-size: 14px;
+  padding: 5px 0;
+  border-bottom: 1px solid #9da28f;
+  line-height: 1.8;
+  justify-content: space-between;
+}
+
+.section-heading > .text-link .plus-mark,
+.intro-bottom .text-link .plus-mark,
+.atelier-copy .text-link .plus-mark,
+.faq-section .text-link .plus-mark,
+.journal-card .text-link .plus-mark {
+  font-size: 22px;
 }
 
 .wordmark {

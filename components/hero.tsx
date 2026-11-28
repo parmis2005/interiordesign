@@ -41,9 +41,12 @@ export function Hero() {
         aria-label="Wohnwelten von Persian Essence"
         poster="/images/hero.webp"
         muted
+        autoPlay
         playsInline
         preload="metadata"
+        onLoadedData={() => video.current?.play().catch(() => {})}
         onEnded={() => setHeroVideo((current) => (current + 1) % HERO_SOURCES.length)}
+        onError={() => setHeroVideo((current) => (current + 1) % HERO_SOURCES.length)}
       >
         <source src={HERO_SOURCES[heroVideo]} type="video/mp4" />
       </video>

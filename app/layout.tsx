@@ -37,14 +37,14 @@ const sans = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL("http://localhost:3000"),
   title: {
-    default: "VÉRUNE — Räume, die sich nach dir anfühlen.",
-    template: "%s · VÉRUNE",
+    default: "Persian Essence — Räume, die sich nach dir anfühlen.",
+    template: "%s · Persian Essence",
   },
   description:
-    "Ein eigenständiger Interior-Design-Entwurf: warme Materialien, zeitlose Räume und persönliche Wohnkonzepte. Entdecke das fiktive Atelier VÉRUNE.",
+    "Ein eigenständiger Interior-Design-Entwurf: warme Materialien, zeitlose Räume und persönliche Wohnkonzepte. Entdecke Persian Essence.",
   robots: { index: false, follow: false },
   openGraph: {
-    title: "VÉRUNE — Interior Atelier",
+    title: "Persian Essence — Interior Atelier",
     description: "Ein Zuhause. Ganz bei dir.",
     locale: "de_DE",
     type: "website",

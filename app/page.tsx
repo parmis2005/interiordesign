@@ -37,7 +37,7 @@ export default function Home() {
               Seele.
             </p>
             <Link className="text-link" href="#atelier">
-              Lerne VÉRUNE kennen <PlusMark />
+              Lerne Persian Essence kennen <PlusMark />
             </Link>
           </div>
         </div>
@@ -58,7 +58,7 @@ export default function Home() {
         </div>
         <ProjectGrid featured />
         <p className="section-footnote">
-          Erfundene Wohnwelten. Eigens für VÉRUNE visualisiert.
+          Erfundene Wohnwelten. Eigens für Persian Essence visualisiert.
         </p>
       </section>
       <section id="leistungen" className="services-section section">
@@ -162,7 +162,7 @@ export default function Home() {
           </span>
         </div>
         <div className="atelier-copy">
-          <span className="eyebrow">Das Atelier VÉRUNE</span>
+          <span className="eyebrow">Das Atelier Persian Essence</span>
           <h2>
             Ein gutes Zuhause
             <br />
@@ -175,12 +175,12 @@ export default function Home() {
             Und Ideen, die nicht laut sein müssen, um etwas zu verändern.
           </p>
           <p>
-            VÉRUNE ist unser Gedanke von persönlichem Interior Design:
+            Persian Essence ist unser Gedanke von persönlichem Interior Design:
             neugierig, feinfühlig und mit einem klaren Blick für das
             Wesentliche. Wir übersetzen deine Geschichte in Räume, in denen du
             dich wiederfindest.
           </p>
-          <span className="signature">Mit Gefühl. Mit VÉRUNE.</span>
+          <span className="signature">Mit Gefühl. Mit Persian Essence.</span>
           <Link className="text-link" href="/kontakt">
             Lass uns kennenlernen <PlusMark />
           </Link>
@@ -244,13 +244,13 @@ export default function Home() {
             <br />
             in denen wir ganz <em>wir selbst</em> sind.“
           </blockquote>
-          <span>VÉRUNE INTERIOR ATELIER</span>
+          <span>Persian Essence INTERIOR ATELIER</span>
         </div>
       </section>
       <section className="section journal-section">
         <div className="section-heading">
           <div>
-            <span className="eyebrow">Das VÉRUNE Journal</span>
+            <span className="eyebrow">Das Persian Essence Journal</span>
             <h2>
               Gedanken, die bleiben.
               <br />

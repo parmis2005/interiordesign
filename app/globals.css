@@ -1,14 +1,14 @@
 :root {
-  --paper: #f6f4ef;
-  --ink: #30352c;
-  --olive: #414b37;
-  --sage: #e8e9df;
-  --line: #d9dbd1;
-  --muted: #606657;
+  --paper: #f7f2e8;
+  --ink: #33271f;
+  --olive: #3e554b;
+  --sage: #ece4d5;
+  --line: #d9cdbd;
+  --muted: #74665a;
   --white: #fffefa;
-  --saffron: #b38a4b;
-  --clay: #9a6550;
-  --bordeaux: #76583f;
+  --saffron: #7b3038;
+  --clay: #a85f48;
+  --bordeaux: #7b3038;
 }
 html {
   --font-serif: Georgia, "Times New Roman", serif !important;
@@ -247,7 +247,9 @@ svg {
   letter-spacing: 0.15em;
 }
 .hero-header .wordmark span {
-  color: #e6d4b1;
+  color: #2f2118;
+  font-weight: 700;
+  text-shadow: 0 1px 8px rgba(247, 242, 232, 0.7);
 }
 .hero-header .desktop-nav {
   gap: 36px;
@@ -292,7 +294,8 @@ svg {
 .desktop-nav {
   display: flex;
   gap: 35px;
-  padding-left: 50px;
+  padding-left: 20px;
+  transform: translateX(-55px);
 }
 .desktop-nav a {
   font-size: 12px;
@@ -2611,4 +2614,84 @@ svg {
 .atelier-copy h2,
 .faq-section h2 {
   font-size: clamp(32px, 3.5vw, 52px);
+}
+
+.contact-intro h1 {
+  font-size: 52px;
+  line-height: 1.12;
+}
+
+/* Persian Essence visual direction: warm plaster, jewel accents and gallery-like cards. */
+body {
+  background: var(--paper);
+}
+
+.values-strip,
+.projects-section {
+  background: var(--sage);
+}
+
+.button {
+  border-radius: 999px;
+}
+
+.filter-bar {
+  gap: 12px;
+  border-bottom-color: var(--line);
+}
+
+.filter-bar button {
+  border-radius: 999px;
+  background: var(--white);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.filter-bar button.active {
+  background: var(--bordeaux);
+  border-color: var(--bordeaux);
+}
+
+.project-grid-full .project-info h3,
+.journal-list .journal-card h2 {
+  font-family: var(--font-sans), Arial, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.project-category {
+  background: var(--bordeaux);
+}
+
+.text-link:hover {
+  color: var(--bordeaux);
+}
+
+.wordmark {
+  font-size: 32px;
+}
+
+.hero-header .wordmark {
+  font-size: 27px;
+}
+
+.wordmark span {
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  .wordmark,
+  .hero-header .wordmark {
+    font-size: 25px;
+  }
+
+  .wordmark span {
+    font-size: 6px;
+  }
+}
+
+@media (max-width: 760px) {
+  .contact-intro h1 {
+    font-size: 36px;
+  }
 }

@@ -8,7 +8,7 @@ export default function Journal() {
     <main id="main">
       <div id="top" />
       <section className="section page-intro journal-intro">
-        <span className="eyebrow">Das VÉRUNE Journal</span>
+        <span className="eyebrow">Das Persian Essence Journal</span>
         <h1>
           Ein neuer Blick.
           <br />

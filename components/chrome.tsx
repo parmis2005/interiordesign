@@ -53,7 +53,7 @@ export function Header() {
   return (
     <header className={`site-header ${pathname === "/" ? "hero-header" : ""}`}>
       <Link href="/" className="wordmark" aria-label="Vérune Startseite">
-        VÉRUNE<span>INTERIOR ATELIER</span>
+        Persian Essence<span>INTERIOR ATELIER</span>
       </Link>
       <nav className="desktop-nav" aria-label="Hauptnavigation">
         {nav.map(([label, url]) => (
@@ -110,7 +110,7 @@ export function Footer() {
       <div className="footer-top">
         <div>
           <Link href="/" className="wordmark footer-logo">
-            VÉRUNE<span>INTERIOR ATELIER</span>
+            Persian Essence<span>INTERIOR ATELIER</span>
           </Link>
           <p>
             Räume mit Gefühl.
@@ -135,13 +135,10 @@ export function Footer() {
           <span className="eyebrow">Unser Atelier</span>
           <span>Leinenbogen 12</span>
           <span>00000 Lichtenau am See</span>
-          <span className="footer-note">
-            Ein erdachter Ort für echte Inspiration.
-          </span>
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© 2026 VÉRUNE · Fiktiver Designentwurf</span>
+        <span>© 2026 Persian Essence · Fiktiver Designentwurf</span>
         <div>
           <Link href="/impressum">Impressum</Link>
           <Link href="/datenschutz">Datenschutz</Link>

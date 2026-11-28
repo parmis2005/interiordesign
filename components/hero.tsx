@@ -31,7 +31,7 @@ export function Hero() {
         key={HERO_SOURCES[heroVideo]}
         ref={video}
         className="hero-video"
-        aria-label="Wohnwelten von VÉRUNE"
+        aria-label="Wohnwelten von Persian Essence"
         poster="/images/hero.webp"
         muted
         playsInline
@@ -59,9 +59,6 @@ export function Hero() {
             Unsere Projekte entdecken
           </Link>
         </div>
-      </div>
-      <div className="hero-bottom">
-        <span>ZEITLOS. PERSÖNLICH. DURCHDACHT.</span>
       </div>
     </section>
   );

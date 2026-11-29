@@ -23,7 +23,7 @@ export default function Contact() {
           <div className="contact-photo">
             <img
               src="/images/materials.webp"
-              alt="Warme Materialmuster im Atelier Persian Essence"
+              alt="Warme Materialmuster im Atelier Persian Interior"
               width="800"
               height="450"
             />

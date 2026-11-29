@@ -60,7 +60,7 @@ export function Header() {
   return (
     <header className={`site-header ${pathname === "/" ? "hero-header" : ""} ${scrolled ? "is-scrolled" : ""}`}>
       <Link href="/" className="wordmark" aria-label="Vérune Startseite">
-        Persian Essence<span>INTERIOR ATELIER</span>
+        Persian Interior<span>INTERIOR ATELIER</span>
       </Link>
       <nav className="desktop-nav" aria-label="Hauptnavigation">
         {nav.map(([label, url]) => (
@@ -117,7 +117,7 @@ export function Footer() {
       <div className="footer-top">
         <div>
           <Link href="/" className="wordmark footer-logo">
-            Persian Essence<span>INTERIOR ATELIER</span>
+            Persian Interior<span>INTERIOR ATELIER</span>
           </Link>
           <p>
             Räume mit Gefühl.
@@ -145,7 +145,7 @@ export function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© 2026 Persian Essence</span>
+        <span>© 2026 Persian Interior</span>
         <div>
           <Link href="/impressum">Impressum</Link>
           <Link href="/datenschutz">Datenschutz</Link>

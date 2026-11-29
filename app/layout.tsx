@@ -38,14 +38,14 @@ const sans = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL("http://localhost:3000"),
   title: {
-    default: "Persian Essence — Räume, die sich nach dir anfühlen.",
-    template: "%s · Persian Essence",
+    default: "Persian Interior — Räume, die sich nach dir anfühlen.",
+    template: "%s · Persian Interior",
   },
   description:
-    "Ein eigenständiger Interior-Design-Entwurf: warme Materialien, zeitlose Räume und persönliche Wohnkonzepte. Entdecke Persian Essence.",
+    "Ein eigenständiger Interior-Design-Entwurf: warme Materialien, zeitlose Räume und persönliche Wohnkonzepte. Entdecke Persian Interior.",
   robots: { index: false, follow: false },
   openGraph: {
-    title: "Persian Essence — Interior Atelier",
+    title: "Persian Interior — Interior Atelier",
     description: "Ein Zuhause. Ganz bei dir.",
     locale: "de_DE",
     type: "website",

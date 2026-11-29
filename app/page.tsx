@@ -38,7 +38,7 @@ export default function Home() {
               Seele.
             </p>
             <Link className="text-link" href="#atelier">
-              Lerne Persian Essence kennen <PlusMark />
+              Lerne Persian Interior kennen <PlusMark />
             </Link>
           </div>
         </div>
@@ -157,7 +157,7 @@ export default function Home() {
           />
         </div>
         <div className="atelier-copy">
-          <span className="eyebrow">Das Atelier Persian Essence</span>
+          <span className="eyebrow">Das Atelier Persian Interior</span>
           <h2>
             Ein gutes Zuhause
             <br />
@@ -170,12 +170,12 @@ export default function Home() {
             Und Ideen, die nicht laut sein müssen, um etwas zu verändern.
           </p>
           <p>
-            Persian Essence ist unser Gedanke von persönlichem Interior Design:
+            Persian Interior ist unser Gedanke von persönlichem Interior Design:
             neugierig, feinfühlig und mit einem klaren Blick für das
             Wesentliche. Wir übersetzen deine Geschichte in Räume, in denen du
             dich wiederfindest.
           </p>
-          <span className="signature">Mit Gefühl. Mit Persian Essence.</span>
+          <span className="signature">Mit Gefühl. Mit Persian Interior.</span>
           <Link className="text-link" href="/kontakt">
             Lass uns kennenlernen <PlusMark />
           </Link>
@@ -209,13 +209,13 @@ export default function Home() {
             <br />
             in denen wir ganz <em>wir selbst</em> sind.“
           </blockquote>
-          <span>Persian Essence INTERIOR ATELIER</span>
+          <span>Persian Interior INTERIOR ATELIER</span>
         </div>
       </section>
       <section className="section journal-section">
         <div className="section-heading">
           <div>
-            <span className="eyebrow">Das Persian Essence Journal</span>
+            <span className="eyebrow">Das Persian Interior Journal</span>
             <h2>
               Gedanken, die bleiben.
               <br />

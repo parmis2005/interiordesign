@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
+import { LanguageSwitcher } from "@/components/language-switcher";
 const nav = [
   ["Projekte", "/projekte?filter=Wohnen"],
   ["Leistungen", "/#leistungen"],
@@ -76,6 +77,7 @@ export function Header() {
       <Link href="/kontakt" className="button header-cta">
         Dein Projekt starten
       </Link>
+      <LanguageSwitcher />
       <button
         ref={toggle}
         className="menu-toggle"

@@ -12,10 +12,15 @@ const HERO_IMAGES = [
 export function Hero() {
   const [heroImage, setHeroImage] = useState(0);
   useEffect(() => {
-    const timer = window.setInterval(() => {
+    const advance = () => {
       setHeroImage((current) => (current + 1) % HERO_IMAGES.length);
-    }, 9000);
-    return () => window.clearInterval(timer);
+    };
+    const firstTimer = window.setTimeout(advance, 3500);
+    const timer = window.setInterval(advance, 6000);
+    return () => {
+      window.clearTimeout(firstTimer);
+      window.clearInterval(timer);
+    };
   }, []);
   return (
     <section className="hero" aria-labelledby="hero-title">

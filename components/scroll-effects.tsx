@@ -34,6 +34,9 @@ export function ScrollEffects() {
     let frame = 0;
     const updateParallax = () => {
       frame = 0;
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
+      document.documentElement.style.setProperty("--scroll-progress", `${Math.min(progress, 1)}`);
       if (hero && window.scrollY < window.innerHeight) {
         hero.style.setProperty("--hero-shift", `${Math.min(window.scrollY * 0.08, 28)}px`);
       }

@@ -45,7 +45,8 @@ export function Hero() {
         </h1>
         <p>
           Wir gestalten Räume, die nicht nur schön aussehen.
-          <br className="desktop-break" /> Sondern sich nach dir anfühlen.
+          <br className="desktop-break" />{" "}
+          <span className="hero-closing-line">Sondern sich nach dir anfühlen.</span>
         </p>
         <div className="hero-actions">
           <Link href="/projekte?filter=Wohnen" className="button button-light">

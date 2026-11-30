@@ -52,7 +52,11 @@ export const metadata: Metadata = {
     images: [{ url: "/images/hero.webp", width: 1536, height: 1024 }],
   },
 };
-export const viewport: Viewport = { themeColor: "#f6f4ef" };
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#f6f4ef",
+};
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {

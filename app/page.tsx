@@ -170,10 +170,15 @@ export default function Home() {
             Und Ideen, die nicht laut sein müssen, um etwas zu verändern.
           </p>
           <p>
-            Persian Interior ist unser Gedanke von persönlichem Interior Design:
-            neugierig, feinfühlig und mit einem klaren Blick für das
-            Wesentliche. Wir übersetzen deine Geschichte in Räume, in denen du
-            dich wiederfindest.
+            Persian Interior steht für Geborgenheit. Wenn ich an meine Heimat
+            zurückdenke, erinnere ich mich an meine Familie, an Wärme und
+            Zufriedenheit – und an das Gefühl, angekommen zu sein. Dieses
+            Gefühl von Zuhause möchte ich mit Persian Interior weitergeben und
+            für jeden Menschen in seinen eigenen vier Wänden erlebbar machen.
+          </p>
+          <p>
+            Wir übersetzen deine Geschichte in Räume, in denen du dich
+            wiederfindest.
           </p>
           <span className="signature">Mit Gefühl. Mit Persian Interior.</span>
           <Link className="text-link" href="/kontakt">

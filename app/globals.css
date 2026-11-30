@@ -3158,3 +3158,11 @@ body {
     transform: translateY(0);
   }
 }
+
+/* Featured project cards use one consistent image format. */
+.projects-section > .project-grid .project-image,
+.projects-section > .project-grid .project-card:nth-child(2) .project-image,
+.projects-section > .project-grid .project-card:nth-child(3) .project-image {
+  height: auto !important;
+  aspect-ratio: 1.05;
+}

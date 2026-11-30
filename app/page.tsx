@@ -77,7 +77,7 @@ export default function Home() {
             {
               title: "Der erste Impuls",
               name: "Interior Beratung",
-              price: "290",
+              price: "390",
               suffix: " / Beratung",
               text: "Neue Perspektiven für dein Zuhause. Gemeinsam finden wir heraus, was dein Raum braucht.",
               features: [
@@ -142,7 +142,7 @@ export default function Home() {
           ))}
         </div>
         <p className="section-footnote">
-          Fiktive Beispielpreise inkl. MwSt. · Möbel und Umsetzung separat ·
+          Inkl. MwSt. · Möbel und Umsetzung separat ·
           Dein Angebot wird individuell abgestimmt.
         </p>
       </section>
@@ -166,8 +166,8 @@ export default function Home() {
             <em>gutem Zuhören.</em>
           </h2>
           <p>
-            Wir mögen Räume mit Charakter. Materialien, die man spüren möchte.
-            Und Ideen, die nicht laut sein müssen, um etwas zu verändern.
+            Wir mögen Räume mit Charakter. Und Ideen, die nicht laut sein müssen,
+            um etwas zu verändern.
           </p>
           <p>
             Persian Interior steht für Geborgenheit. Wenn ich an meine Heimat
@@ -214,7 +214,7 @@ export default function Home() {
             <br />
             in denen wir ganz <em>wir selbst</em> sind.“
           </blockquote>
-          <span>Persian Interior INTERIOR ATELIER</span>
+          <span>Persian Interior</span>
         </div>
       </section>
       <section className="section journal-section">

@@ -12,7 +12,7 @@ const entries = [
   ],
   [
     "Ist eine Zusammenarbeit auch digital möglich?",
-    "Unser Konzept sieht persönliche Beratung im Atelier und digitale Gespräche vor. Für eine digitale Planung arbeiten wir mit deinem Grundriss, Raumfotos und einem gemeinsamen Gespräch über deine Wünsche.",
+    "Ja. Unsere Zusammenarbeit ist auch digital möglich, da wir international arbeiten. Für die Planung nutzen wir deinen Grundriss und Raumfotos und besprechen deine Wünsche gemeinsam in einem persönlichen Gespräch.",
   ],
   [
     "Wie lange dauert ein Interior-Konzept?",
@@ -20,7 +20,7 @@ const entries = [
   ],
   [
     "Sind Möbel und Umsetzung im Preis enthalten?",
-    "Die angegebenen Beispielpreise beziehen sich auf die jeweilige Designleistung. Möbel, Materialien, Lieferung und handwerkliche Umsetzung sind separat zu planen. Alle Preise auf dieser Website sind frei erfundene Bruttopreise für den Kundenentwurf.",
+    "Die angegebenen Preise beziehen sich auf die jeweilige Designleistung. Möbel, Materialien, Lieferung und handwerkliche Umsetzung sind separat zu planen. Alle Preise werden individuell auf den jeweiligen Kundenentwurf abgestimmt.",
   ],
 ];
 export function FAQ() {

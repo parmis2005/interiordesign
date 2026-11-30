@@ -1,48 +1,63 @@
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "Impressum · Entwurfshinweis" };
+
+export const metadata: Metadata = { title: "Impressum" };
+
 export default function Legal() {
   return (
     <main id="main" className="section legal-page">
       <div id="top" />
       <span className="eyebrow">Transparenz</span>
       <h1>Impressum</h1>
-      <h2>Ein fiktives Atelier. Ein vollständiger Designentwurf.</h2>
+
+      <h2>Angaben gemäß § 5 DDG</h2>
       <p>
-        Diese Website ist ein gestalterischer Kundenentwurf und stellt kein
-        tatsächlich existierendes Unternehmen dar. VÉRUNE Interior Atelier,
-        sämtliche Namen, Unternehmensangaben, Projektorte, Leistungen und Preise
-        wurden für diese Präsentation erfunden. Es werden keine verbindlichen
-        Angebote abgegeben oder Verträge geschlossen.
-      </p>
-      <h2>Erfundene Unternehmensdaten</h2>
-      <p>
-        VÉRUNE Interior Atelier
+        Frau Parmis Paschaei
         <br />
-        Leinenbogen 12
+        Inhaberin von Digital Vision
         <br />
-        00000 Lichtenau am See
+        Erfurter Straße 16
         <br />
-        bonjour@verune.example
+        41069 Mönchengladbach
+        <br />
+        Deutschland
       </p>
+
+      <h2>Kontakt</h2>
       <p>
-        Die Adresse und die E-Mail-Adresse sind absichtlich nicht als reale
-        Kontaktmöglichkeiten nutzbar. Die Domain .example ist für Beispiele
-        vorgesehen.
+        Telefon:
+        <br />
+        E-Mail:
       </p>
-      <h2>Bildwelt und Inhalte</h2>
+
+      <h2>Umsatzsteuer</h2>
       <p>
-        Die Interior-Bilder wurden mithilfe generativer KI eigens für diesen
-        Entwurf erstellt. Der Hero-Film wurde aus diesen Bildern als animierte
-        Filmsequenz komponiert. Abgebildete Räume sind Visualisierungen, keine
-        dokumentierten Kundenprojekte. Texte, Gestaltung und Projektgeschichten
-        wurden für diese Präsentation entwickelt.
+        Gemäß § 19 UStG wird keine Umsatzsteuer berechnet
+        (Kleinunternehmerregelung).
       </p>
-      <h2>Vor einem echten Geschäftsbetrieb</h2>
+
+      <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
       <p>
-        Dieser Entwurf ist kein rechtliches Impressum für ein aktives
-        Unternehmen. Vor einem kommerziellen Einsatz müssen die Angaben durch
-        die tatsächlich verantwortliche Person und die für das konkrete
-        Unternehmen erforderlichen Informationen ersetzt werden.
+        Frau Parmis Paschaei
+        <br />
+        Erfurter Straße 16
+        <br />
+        41069 Mönchengladbach
+      </p>
+
+      <h2>EU-Streitschlichtung</h2>
+      <p>
+        Die Europäische Kommission stellt eine Plattform zur
+        Online-Streitbeilegung (OS) bereit:{" "}
+        <a
+          href="https://ec.europa.eu/consumers/odr/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          https://ec.europa.eu/consumers/odr/
+        </a>
+        . Wir sind nicht verpflichtet und nicht bereit, an einem
+        Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle
+        teilzunehmen.
       </p>
     </main>
   );

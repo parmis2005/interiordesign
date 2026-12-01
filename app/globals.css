@@ -385,10 +385,12 @@ svg {
 }
 @media (max-width: 760px) {
   .language-switch {
-    right: 14px;
-    bottom: 14px;
+    position: fixed;
+    right: max(14px, env(safe-area-inset-right));
+    bottom: max(14px, env(safe-area-inset-bottom));
     width: 28px;
     height: 28px;
+    z-index: 80;
   }
 }
 .site-header:not(.hero-header) .header-cta {
@@ -1981,8 +1983,10 @@ svg {
   .menu-toggle {
     display: grid;
     place-items: center;
-    margin-right: -10px;
-    position: relative;
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    margin: 0;
     z-index: 42;
   }
   .mobile-nav {

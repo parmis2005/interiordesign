@@ -3,6 +3,24 @@ import Link from "next/link";
 import { useState } from "react";
 import { Plus } from "lucide-react";
 import { galleryItems } from "@/lib/content";
+
+const homeRoomFilters = [
+  ["Wohnzimmer", "Wohnen"],
+  ["Schlafzimmer", "Schlafen"],
+  ["Esszimmer", "Essen"],
+  ["Badezimmer", "Bad"],
+  ["Arbeitszimmer", "Arbeiten"],
+  ["Außenbereich", "Außenbereich"],
+] as const;
+
+const categoryLabels: Record<string, string> = {
+  Wohnen: "Wohnzimmer",
+  Schlafen: "Schlafzimmer",
+  Essen: "Esszimmer",
+  Bad: "Badezimmer",
+  Arbeiten: "Arbeitszimmer",
+};
+
 export function ProjectGrid({
   filterable = false,
   featured = false,
@@ -13,6 +31,13 @@ export function ProjectGrid({
   initialFilter?: string;
 }) {
   const [filter, setFilter] = useState(initialFilter);
+  const [portfolioOpen, setPortfolioOpen] = useState(false);
+  const [homeMenuOpen, setHomeMenuOpen] = useState(
+    initialFilter !== "Alle Räume" &&
+      initialFilter !== "Wohnen" &&
+      initialFilter !== "Hotel" &&
+      initialFilter !== "Café",
+  );
   const isHotelItem = (item: (typeof galleryItems)[number]) =>
     item.image.startsWith("generated/hotel/");
   const isCafeItem = (item: (typeof galleryItems)[number]) =>
@@ -34,29 +59,63 @@ export function ProjectGrid({
         galleryItems.find((p) => p.category === category),
     ).filter((item): item is (typeof galleryItems)[number] => Boolean(item))
     : allVisible;
+
+  if (filterable && !portfolioOpen) {
+    return (
+      <button
+        type="button"
+        className="portfolio-entry"
+        onClick={() => setPortfolioOpen(true)}
+        aria-expanded="false"
+      >
+        <span>Entdecke unsere Räumlichkeiten mit Stil</span>
+      </button>
+    );
+  }
+
   return (
     <>
       {filterable && (
         <div className="filter-bar" aria-label="Projekte filtern">
-          {[
-            "Wohnen",
-            "Schlafen",
-            "Essen",
-            "Bad",
-            "Arbeiten",
-            "Außenbereich",
-            "Hotel",
-            "Café",
-          ].map((f) => (
-            <button
-              key={f}
-              aria-pressed={f === filter}
-              onClick={() => setFilter(f)}
-              className={f === filter ? "active" : ""}
-            >
-              {f}
-            </button>
-          ))}
+          {homeMenuOpen ? (
+            <>
+              <button
+                type="button"
+                onClick={() => {
+                  setHomeMenuOpen(false);
+                  setFilter("Wohnen");
+                }}
+              >
+                ← Zurück
+              </button>
+              {homeRoomFilters.map(([label, value]) => (
+                <button
+                  type="button"
+                  key={value}
+                  aria-pressed={value === filter && value !== "Wohnen"}
+                  onClick={() => setFilter(value)}
+                  className={value === filter && value !== "Wohnen" ? "active" : ""}
+                >
+                  {label}
+                </button>
+              ))}
+            </>
+          ) : (
+            ["Wohnen", "Hotel", "Café"].map((f) => (
+              <button
+                type="button"
+                key={f}
+                aria-pressed={f === filter}
+                onClick={() => {
+                  setFilter(f);
+                  setHomeMenuOpen(f === "Wohnen");
+                }}
+                className={f === filter ? "active" : ""}
+              >
+                {f}
+              </button>
+            ))
+          )}
         </div>
       )}
       <div
@@ -75,7 +134,9 @@ export function ProjectGrid({
               ) : (
                 <img src={`/images/${p.image}`} alt={`${p.title}: ${p.subtitle}`} loading="lazy" width="1122" height="1402" />
               )}
-              <span className="project-category">{p.category}</span>
+              <span className="project-category">
+                {categoryLabels[p.category] ?? p.category}
+              </span>
               {(p as { video?: boolean }).video && <span className="project-video-label">● Film</span>}
               <span className="project-plus">
                 <Plus size={23} />

@@ -19,8 +19,8 @@ export default async function Projects({
     "Café",
   ];
   const initialFilter = filters.includes(params.filter ?? "")
-    ? params.filter ?? "Alle Räume"
-    : "Alle Räume";
+    ? params.filter ?? "Wohnen"
+    : "Wohnen";
   return (
     <main id="main">
       <div id="top" />

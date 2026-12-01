@@ -22,8 +22,8 @@ export function Hero() {
       const next = new Image();
       next.src = HERO_IMAGES[1];
     }, 2500);
-    const firstTimer = window.setTimeout(advance, 3500);
-    const timer = window.setInterval(advance, 6000);
+    const firstTimer = window.setTimeout(advance, 5000);
+    const timer = window.setInterval(advance, 10000);
     return () => {
       if (preloadTimer) window.clearTimeout(preloadTimer);
       window.clearTimeout(firstTimer);

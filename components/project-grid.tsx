@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { Plus } from "lucide-react";
 import { galleryItems } from "@/lib/content";
 
@@ -60,15 +60,19 @@ export function ProjectGrid({
             ["Hotel", "Hotel"],
             ["Café", "Café"],
           ].map(([label, value]) => (
-            <button
-              type="button"
-              key={value}
-              aria-pressed={value === filter}
-              onClick={() => setFilter(value)}
-              className={value === filter ? "active" : ""}
-            >
-              {label}
-            </button>
+            <Fragment key={value}>
+              {value === "Arbeiten" && (
+                <span className="filter-break" aria-hidden="true" />
+              )}
+              <button
+                type="button"
+                aria-pressed={value === filter}
+                onClick={() => setFilter(value)}
+                className={value === filter ? "active" : ""}
+              >
+                {label}
+              </button>
+            </Fragment>
           ))}
         </div>
       )}

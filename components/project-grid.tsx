@@ -15,12 +15,20 @@ export function ProjectGrid({
   const [filter, setFilter] = useState(initialFilter);
   const isHotelItem = (item: (typeof galleryItems)[number]) =>
     item.image.startsWith("generated/hotel/");
+  const isCafeItem = (item: (typeof galleryItems)[number]) =>
+    item.category === "Café";
   const allVisible =
     filter === "Alle Räume"
       ? galleryItems
+      : filter === "Wohnen"
+        ? galleryItems.filter((item) => !isHotelItem(item) && !isCafeItem(item))
       : filter === "Hotel"
         ? galleryItems.filter(isHotelItem)
-        : galleryItems.filter((p) => p.category === filter && !isHotelItem(p));
+        : filter === "Café"
+          ? galleryItems.filter(isCafeItem)
+          : galleryItems.filter(
+              (p) => p.category === filter && !isHotelItem(p) && !isCafeItem(p),
+            );
   const visible = featured
     ? ["Wohnen", "Schlafen", "Essen", "Bad"].map((category) =>
         galleryItems.find((p) => p.category === category),

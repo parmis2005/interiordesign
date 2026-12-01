@@ -194,6 +194,14 @@ export const galleryItems = [
   { slug: "outdoor-hotel-02", title: "Rooftop Horizon", category: "Außenbereich", subtitle: "Pool und Landschaft über den Dächern.", image: "generated/hotel/aussenbereich-hotel-02.png", area: "Hotel-Terrasse" },
   { slug: "outdoor-hotel-03", title: "Pool Pavilion", category: "Außenbereich", subtitle: "Ein atmosphärischer Außenraum für lange Abende.", image: "generated/hotel/aussenbereich-hotel-03.png", area: "Hotel-Pool" },
   { slug: "outdoor-hotel-04", title: "The Garden Lounge", category: "Außenbereich", subtitle: "Pergola, Feuer und weiche Sitzplätze im Grünen.", image: "generated/hotel/aussenbereich-hotel-04.png", area: "Hotel-Garten" },
+  { slug: "cafe-marble-counter", title: "The Marble Counter", category: "Café", subtitle: "Kühler Stein, klare Linien und ruhige Morgen.", image: "generated/cafe/cafe-marble-counter.webp", area: "Café-Bar" },
+  { slug: "cafe-seating-room", title: "White Room", category: "Café", subtitle: "Helles Sitzen zwischen Marmor und Licht.", image: "generated/cafe/cafe-seating-room.webp", area: "Café-Lounge" },
+  { slug: "cafe-stone-bar", title: "Stone Bar", category: "Café", subtitle: "Mineralische Oberflächen für den ersten Kaffee.", image: "generated/cafe/cafe-stone-bar.webp", area: "Café-Bar" },
+  { slug: "cafe-lounge", title: "Quiet Table", category: "Café", subtitle: "Ein stiller Ort mit kühler, skulpturaler Eleganz.", image: "generated/cafe/cafe-lounge.webp", area: "Café-Lounge" },
+  { slug: "cafe-velvet-heritage", title: "Velvet Heritage", category: "Café", subtitle: "Tiefe Farben, weiches Licht und zeitlose Eleganz.", image: "generated/cafe/cafe-velvet-heritage.webp", area: "Café-Salon" },
+  { slug: "cafe-retro-color", title: "Color Club", category: "Café", subtitle: "Mutige Farben und runde Formen für gute Gespräche.", image: "generated/cafe/cafe-retro-color.webp", area: "Café-Lounge" },
+  { slug: "cafe-industrial-loft", title: "Loft Roast", category: "Café", subtitle: "Rohes Material, warmes Leder und urbaner Charakter.", image: "generated/cafe/cafe-industrial-loft.webp", area: "Café-Halle" },
+  { slug: "cafe-botanical", title: "Greenhouse Café", category: "Café", subtitle: "Ein lebendiger Rückzugsort zwischen Pflanzen und Licht.", image: "generated/cafe/cafe-botanical.webp", area: "Café-Garten" },
 ];
 
 export const articles = [

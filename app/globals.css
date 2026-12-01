@@ -2007,15 +2007,15 @@ svg {
     background: var(--paper);
     display: flex;
     flex-direction: column;
-    padding: 45px 30px;
-    gap: 17px;
+    padding: 32px 30px;
+    gap: 10px;
     z-index: 41;
     overflow: auto;
   }
   .mobile-nav > a {
     font-family: var(--font-serif);
-    font-size: 40px;
-    line-height: 1.4;
+    font-size: 26px;
+    line-height: 1.25;
   }
   .mobile-nav > p {
     margin-top: auto;
@@ -3191,6 +3191,33 @@ body {
 .projects-section > .project-grid .project-card:nth-child(3) .project-image {
   height: auto !important;
   aspect-ratio: 1.05;
+}
+
+/* Every card in the full project gallery uses the same bounded image frame. */
+.project-grid-full {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  min-width: 0;
+}
+
+.project-grid-full .project-image,
+.project-grid-full .project-card:nth-child(3n + 2) .project-image,
+.project-grid-full .project-card:nth-child(4n + 3) .project-image {
+  width: 100%;
+  height: auto !important;
+  aspect-ratio: 1.05;
+}
+
+@media (max-width: 760px) {
+  .project-grid-full {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+
+  .project-grid-full .project-image,
+  .project-grid-full .project-card:nth-child(3n + 2) .project-image,
+  .project-grid-full .project-card:nth-child(4n + 3) .project-image {
+    aspect-ratio: 1 / 1;
+  }
 }
 
 .legal-page h1 {

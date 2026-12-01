@@ -8,7 +8,19 @@ export default async function Projects({
   searchParams: Promise<{ filter?: string }>;
 }) {
   const params = await searchParams;
-  const initialFilter = params.filter === "Wohnen" ? "Wohnen" : "Alle Räume";
+  const filters = [
+    "Wohnen",
+    "Schlafen",
+    "Essen",
+    "Bad",
+    "Arbeiten",
+    "Außenbereich",
+    "Hotel",
+    "Café",
+  ];
+  const initialFilter = filters.includes(params.filter ?? "")
+    ? params.filter ?? "Alle Räume"
+    : "Alle Räume";
   return (
     <main id="main">
       <div id="top" />

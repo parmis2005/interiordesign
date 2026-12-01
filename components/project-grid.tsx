@@ -13,10 +13,14 @@ export function ProjectGrid({
   initialFilter?: string;
 }) {
   const [filter, setFilter] = useState(initialFilter);
+  const isHotelItem = (item: (typeof galleryItems)[number]) =>
+    item.image.startsWith("generated/hotel/");
   const allVisible =
     filter === "Alle Räume"
       ? galleryItems
-      : galleryItems.filter((p) => p.category === filter);
+      : filter === "Hotel"
+        ? galleryItems.filter(isHotelItem)
+        : galleryItems.filter((p) => p.category === filter && !isHotelItem(p));
   const visible = featured
     ? ["Wohnen", "Schlafen", "Essen", "Bad"].map((category) =>
         galleryItems.find((p) => p.category === category),
@@ -26,7 +30,16 @@ export function ProjectGrid({
     <>
       {filterable && (
         <div className="filter-bar" aria-label="Projekte filtern">
-          {["Wohnen", "Schlafen", "Essen", "Bad", "Arbeiten", "Außenbereich"].map((f) => (
+          {[
+            "Wohnen",
+            "Schlafen",
+            "Essen",
+            "Bad",
+            "Arbeiten",
+            "Außenbereich",
+            "Hotel",
+            "Café",
+          ].map((f) => (
             <button
               key={f}
               aria-pressed={f === filter}

@@ -12,27 +12,32 @@ const HERO_IMAGES = [
 export function Hero() {
   const [heroImage, setHeroImage] = useState(0);
   useEffect(() => {
+    let preloadTimer: number | undefined;
     const advance = () => {
       setHeroImage((current) => (current + 1) % HERO_IMAGES.length);
     };
+    // Keep the initial render light. Preload the next slide shortly before
+    // the first transition instead of downloading every hero image at once.
+    preloadTimer = window.setTimeout(() => {
+      const next = new Image();
+      next.src = HERO_IMAGES[1];
+    }, 2500);
     const firstTimer = window.setTimeout(advance, 3500);
     const timer = window.setInterval(advance, 6000);
     return () => {
+      if (preloadTimer) window.clearTimeout(preloadTimer);
       window.clearTimeout(firstTimer);
       window.clearInterval(timer);
     };
   }, []);
   return (
     <section className="hero" aria-labelledby="hero-title">
-      {HERO_IMAGES.map((source, index) => (
-        <img
-          key={source}
-          className={`hero-image ${index === heroImage ? "is-active" : ""}`}
-          aria-hidden={index !== heroImage}
-          src={source}
-          alt=""
-        />
-      ))}
+      <img
+        className="hero-image is-active"
+        src={HERO_IMAGES[heroImage]}
+        alt=""
+        fetchPriority="high"
+      />
       <div className="hero-shade" />
       <div className="hero-content">
         <div className="eyebrow hero-eyebrow">

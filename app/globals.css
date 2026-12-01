@@ -1954,9 +1954,21 @@ svg {
   .hero-header .wordmark {
     color: var(--ink);
     font-size: 30px;
+    transition: font-size 220ms ease, transform 220ms ease;
   }
   .hero-header .wordmark span {
     color: var(--muted);
+    transition: font-size 220ms ease, margin-top 220ms ease;
+  }
+  .hero-header.is-scrolled {
+    height: 64px;
+  }
+  .hero-header.is-scrolled .wordmark {
+    font-size: 18px;
+  }
+  .hero-header.is-scrolled .wordmark span {
+    font-size: 5px;
+    margin-top: 2px;
   }
   .hero-header .menu-toggle {
     color: var(--ink);
@@ -1983,9 +1995,9 @@ svg {
   .menu-toggle {
     display: grid;
     place-items: center;
-    position: absolute;
-    top: 14px;
-    right: 14px;
+    position: fixed;
+    top: 10px;
+    right: max(14px, env(safe-area-inset-right));
     margin: 0;
     z-index: 42;
   }
@@ -3101,8 +3113,9 @@ body {
   .wordmark,
   .hero-header .wordmark {
     min-width: 0;
-    max-width: calc(100vw - 96px);
-    font-size: clamp(24px, 5vw, 32px);
+    max-width: calc(100vw - 150px);
+    font-size: clamp(20px, 4.5vw, 25px);
+    letter-spacing: 0.1em;
     white-space: nowrap;
   }
 

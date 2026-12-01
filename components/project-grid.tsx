@@ -93,7 +93,10 @@ export function ProjectGrid({
                   type="button"
                   key={value}
                   aria-pressed={value === filter && value !== "Wohnen"}
-                  onClick={() => setFilter(value)}
+                  onClick={() => {
+                    setFilter(value);
+                    setHomeMenuOpen(false);
+                  }}
                   className={value === filter && value !== "Wohnen" ? "active" : ""}
                 >
                   {label}
@@ -118,11 +121,12 @@ export function ProjectGrid({
           )}
         </div>
       )}
-      <div
-        className={`project-grid ${filterable ? "project-grid-full" : ""}`}
-        aria-live="polite"
-      >
-        {visible.map((p, index) => (
+      {!homeMenuOpen && (
+        <div
+          className={`project-grid ${filterable ? "project-grid-full" : ""}`}
+          aria-live="polite"
+        >
+          {visible.map((p, index) => (
           <Link
             className="project-card"
             href={`/kontakt?projekt=${encodeURIComponent(p.title)}`}
@@ -147,11 +151,12 @@ export function ProjectGrid({
             </div>
             <p>{p.subtitle}</p>
           </Link>
-        ))}
-        {filterable && filter === "Arbeiten" && (
-          <p className="gallery-empty">Arbeitswelten folgen bald.</p>
-        )}
-      </div>
+          ))}
+          {filterable && filter === "Arbeiten" && (
+            <p className="gallery-empty">Arbeitswelten folgen bald.</p>
+          )}
+        </div>
+      )}
     </>
   );
 }

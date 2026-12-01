@@ -3228,7 +3228,12 @@ body {
 
 /* Every card in the full project gallery uses the same bounded image frame. */
 .project-grid-full {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  grid-auto-flow: row;
+  min-width: 0;
+}
+
+.project-grid-full > .project-card {
   min-width: 0;
 }
 
@@ -3242,7 +3247,7 @@ body {
 
 @media (max-width: 760px) {
   .project-grid-full {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) !important;
     width: 100%;
   }
 

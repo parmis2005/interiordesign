@@ -4,15 +4,6 @@ import { useState } from "react";
 import { Plus } from "lucide-react";
 import { galleryItems } from "@/lib/content";
 
-const homeRoomFilters = [
-  ["Wohnzimmer", "Wohnen"],
-  ["Schlafzimmer", "Schlafen"],
-  ["Esszimmer", "Essen"],
-  ["Badezimmer", "Bad"],
-  ["Arbeitszimmer", "Arbeiten"],
-  ["Außenbereich", "Außenbereich"],
-] as const;
-
 const categoryLabels: Record<string, string> = {
   Wohnen: "Wohnzimmer",
   Schlafen: "Schlafzimmer",
@@ -31,13 +22,6 @@ export function ProjectGrid({
   initialFilter?: string;
 }) {
   const [filter, setFilter] = useState(initialFilter);
-  const [portfolioOpen, setPortfolioOpen] = useState(false);
-  const [homeMenuOpen, setHomeMenuOpen] = useState(
-    initialFilter !== "Alle Räume" &&
-      initialFilter !== "Wohnen" &&
-      initialFilter !== "Hotel" &&
-      initialFilter !== "Café",
-  );
   const isHotelItem = (item: (typeof galleryItems)[number]) =>
     item.image.startsWith("generated/hotel/");
   const isCafeItem = (item: (typeof galleryItems)[number]) =>
@@ -46,7 +30,9 @@ export function ProjectGrid({
     filter === "Alle Räume"
       ? galleryItems
       : filter === "Wohnen"
-        ? galleryItems.filter((item) => !isHotelItem(item) && !isCafeItem(item))
+        ? galleryItems.filter(
+            (item) => item.category === "Wohnen" && !isHotelItem(item) && !isCafeItem(item),
+          )
       : filter === "Hotel"
         ? galleryItems.filter(isHotelItem)
         : filter === "Café"
@@ -60,72 +46,36 @@ export function ProjectGrid({
     ).filter((item): item is (typeof galleryItems)[number] => Boolean(item))
     : allVisible;
 
-  if (filterable && !portfolioOpen) {
-    return (
-      <button
-        type="button"
-        className="portfolio-entry"
-        onClick={() => setPortfolioOpen(true)}
-        aria-expanded="false"
-      >
-        <span>Entdecke unsere Räumlichkeiten mit Stil</span>
-      </button>
-    );
-  }
-
   return (
     <>
       {filterable && (
         <div className="filter-bar" aria-label="Projekte filtern">
-          {homeMenuOpen ? (
-            <>
-              <button
-                type="button"
-                onClick={() => {
-                  setHomeMenuOpen(false);
-                  setFilter("Wohnen");
-                }}
-              >
-                ← Zurück
-              </button>
-              {homeRoomFilters.map(([label, value]) => (
-                <button
-                  type="button"
-                  key={value}
-                  aria-pressed={value === filter && value !== "Wohnen"}
-                  onClick={() => {
-                    setFilter(value);
-                    setHomeMenuOpen(false);
-                  }}
-                  className={value === filter && value !== "Wohnen" ? "active" : ""}
-                >
-                  {label}
-                </button>
-              ))}
-            </>
-          ) : (
-            ["Wohnen", "Hotel", "Café"].map((f) => (
-              <button
-                type="button"
-                key={f}
-                aria-pressed={f === filter}
-                onClick={() => {
-                  setFilter(f);
-                  setHomeMenuOpen(f === "Wohnen");
-                }}
-                className={f === filter ? "active" : ""}
-              >
-                {f}
-              </button>
-            ))
-          )}
+          {[
+            ["Wohnen", "Wohnen"],
+            ["Schlafen", "Schlafen"],
+            ["Essen", "Essen"],
+            ["Bad", "Bad"],
+            ["Arbeiten", "Arbeiten"],
+            ["Außenbereich", "Außenbereich"],
+            ["Hotel", "Hotel"],
+            ["Café", "Café"],
+          ].map(([label, value]) => (
+            <button
+              type="button"
+              key={value}
+              aria-pressed={value === filter}
+              onClick={() => setFilter(value)}
+              className={value === filter ? "active" : ""}
+            >
+              {label}
+            </button>
+          ))}
         </div>
       )}
-      {!homeMenuOpen && (
-        <div
-          className={`project-grid ${filterable ? "project-grid-full" : ""}`}
-          aria-live="polite"
-        >
+      <div
+        className={`project-grid ${filterable ? "project-grid-full" : ""}`}
+        aria-live="polite"
+      >
           {visible.map((p, index) => (
           <Link
             className="project-card"
@@ -155,8 +105,7 @@ export function ProjectGrid({
           {filterable && filter === "Arbeiten" && (
             <p className="gallery-empty">Arbeitswelten folgen bald.</p>
           )}
-        </div>
-      )}
+      </div>
     </>
   );
 }

@@ -181,6 +181,23 @@ export default function Home() {
             wiederfindest.
           </p>
           <span className="signature">Mit Gefühl. Mit Persian Interior.</span>
+          <div className="atelier-principles" aria-label="Unser Anspruch">
+            <div>
+              <span>01</span>
+              <strong>Persönlich</strong>
+              <p>Deine Geschichte gibt die Richtung vor.</p>
+            </div>
+            <div>
+              <span>02</span>
+              <strong>Maßgeschneidert</strong>
+              <p>Jedes Konzept entsteht für genau deinen Raum.</p>
+            </div>
+            <div>
+              <span>03</span>
+              <strong>Durchdacht</strong>
+              <p>Vom ersten Material bis zum letzten Detail.</p>
+            </div>
+          </div>
           <Link className="text-link" href="/kontakt">
             Lass uns kennenlernen <PlusMark />
           </Link>

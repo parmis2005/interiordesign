@@ -927,6 +927,36 @@ svg {
   font-size: 26px;
   margin: 25px 0 26px;
 }
+.atelier-principles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 520px;
+  margin: 0 0 30px;
+  padding-top: 20px;
+  border-top: 1px solid #b7bbaa;
+}
+.atelier-principles > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.atelier-principles span {
+  color: var(--bordeaux);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+}
+.atelier-principles strong {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+.atelier-principles p {
+  margin: 4px 0 0;
+  font-size: 11px;
+  line-height: 1.55;
+}
 .atelier-copy .text-link {
   font-size: 12px;
 }
@@ -1372,33 +1402,6 @@ svg {
 .portfolio-list {
   padding-top: 0;
   padding-bottom: 110px;
-}
-.portfolio-entry {
-  width: fit-content;
-  max-width: 100%;
-  min-height: 58px;
-  margin-inline: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 14px 22px;
-  border: 1px solid var(--bordeaux);
-  border-radius: 999px;
-  background: var(--bordeaux);
-  color: var(--paper);
-  font-family: var(--font-serif), Georgia, serif;
-  font-size: clamp(19px, 2vw, 28px);
-  line-height: 1;
-  text-align: left;
-  transition: background 220ms ease, color 220ms ease, transform 220ms ease;
-}
-.portfolio-entry:hover {
-  background: #62252d;
-  color: var(--paper);
-  transform: translateY(-3px);
-}
-.portfolio-entry svg {
-  display: none;
 }
 .filter-bar {
   display: flex;
@@ -2302,6 +2305,11 @@ svg {
   .atelier-copy p {
     font-size: 14px;
   }
+  .atelier-principles {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-bottom: 26px;
+  }
   .atelier-copy .text-link {
     font-size: 12px;
   }
@@ -2914,12 +2922,6 @@ svg {
   hyphens: auto;
 }
 @media (max-width: 760px) {
-  .portfolio-entry {
-    min-height: 50px;
-    padding: 12px 18px;
-    font-size: clamp(18px, 5vw, 24px);
-  }
-
   .legal-page h1 {
     font-size: clamp(42px, 12vw, 59px);
   }

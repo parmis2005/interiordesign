@@ -33,8 +33,8 @@ export default async function Projects({
         </h1>
         <p>
           Jedes Zuhause erzählt eine andere Geschichte. Entdecke unsere
-          Wohnwelten, Materialstudien und filmischen Einblicke – von Wohnen
-          bis Bad.
+          Wohnwelten, Hotelräume und Café-Konzepte – von privaten Rückzugsorten
+          bis zu Räumen für Begegnung.
         </p>
       </section>
       <section className="section portfolio-list">
